@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premier League Base｜プレミアリーグの情報を、あなたに届けたい</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif; color:#16161d; background:#eef1ea; }
+  header { background: linear-gradient(135deg,#37003c 0%,#5b0a63 55%,#0a3d1f 130%); color:#fff; padding:24px 16px 16px; }
+  .kicker { font-size:11px; letter-spacing:.25em; font-weight:800; color:#00ff85; margin:0 0 6px; }
+  .site-title { font-size:29px; font-weight:900; margin:0; line-height:1.25; }
+  .site-desc { font-size:13px; opacity:.9; margin:8px 0 0; }
+  nav { display:flex; gap:8px; overflow-x:auto; padding:12px 16px; background:#fff; border-bottom:2px solid #37003c; white-space:nowrap; }
+  nav a { color:#37003c; text-decoration:none; font-size:14px; font-weight:800; padding:6px 12px; border:2px solid #37003c; border-radius:999px; }
+  nav a:first-child { background:#37003c; color:#fff; }
+  main { max-width:980px; margin:0 auto; padding:16px; display:grid; grid-template-columns:1fr; gap:14px; }
+  @media (min-width:820px){ main{ grid-template-columns:1.6fr 1fr; } .wide{ grid-column:1/-1; } }
+  .box { background:#fff; border-radius:14px; padding:16px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+  .box h2 { margin:0 0 10px; font-size:17px; }
+  .box h2 span { color:#37003c; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th,td { padding:7px 6px; border-bottom:1px solid #eee; text-align:left; }
+  th { font-size:11px; color:#777; }
+  td.pts { font-weight:900; text-align:right; }
+  tr.top td { background:#eef7ee; } tr.drop td { background:#fdecec; }
+  .featured { background:#16161d; color:#fff; border-left:6px solid #00ff85; }
+  .featured .label { color:#00ff85; font-size:12px; font-weight:900; letter-spacing:.15em; }
+  .featured a { color:#fff; text-decoration:none; font-size:21px; font-weight:900; line-height:1.45; display:block; margin-top:6px; }
+  .post { padding:10px 0; border-bottom:1px solid #eee; }
+  .post:last-child { border-bottom:none; }
+  .post a { color:#16161d; text-decoration:none; font-size:16px; font-weight:800; line-height:1.5; }
+  .meta { font-size:12px; color:#777; margin-top:4px; }
+  .tag { display:inline-block; background:#37003c; color:#fff; border-radius:4px; padding:1px 7px; margin-right:6px; font-weight:800; }
+  .tag.red{background:#ef0107}.tag.gold{background:#f5a623;color:#16161d}.tag.green{background:#0a7a3d}
+  ul.plain { margin:0; padding-left:18px; font-size:14px; line-height:1.9; }
+  .note { font-size:11px; color:#888; margin-top:8px; }
+  footer { text-align:center; font-size:12px; color:#666; padding:10px 16px 40px; }
+  footer a { color:#37003c; font-weight:700; }
+</style>
+</head>
+<body>
+<header>
+  <p class="site-title">Premier League Base</p>
+  <p class="site-desc">プレミアリーグの情報を、あなたに届けたい</p>
+  <p class="site-desc">ブログ「プレミアリーグの現在地」／YouTube「ゆっくりプレミアリーグ」</p>
+</header>
+<nav>
+  <a href="#">最新</a><a href="#">順位表</a><a href="#">週プレまとめ</a><a href="#">記録</a><a href="#">スタッツ解説</a><a href="#">出場停止</a><a href="#">日本人選手</a><a href="#">アーセナル</a>
+</nav>
+<main>
+  <section class="box featured wide"><span class="label">第17節終了</span><a href="https://premier-genzaichi.blogspot.com/">アーセナルはパレスと1-1、首位の差は4点に。鎌田のアシストで同点</a></section>
+
+  <section class="box">
+    <h2><span>■</span> 最新記事</h2>
+    <article class="post"><a href="#">[記録] ブルーノ、今夜のアシスト1つでアンリに並ぶ</a><div class="meta"><span class="tag gold">記録</span>12月27日</div></article>
+    <article class="post"><a href="#">[日本人選手] 三笘はメンバー外のまま。ブライトンは4-0で暫定3位</a><div class="meta"><span class="tag green">日本人選手</span>12月27日</div></article>
+    <article class="post"><a href="#">[週プレまとめ] シティが34点で追走。クリスマスの6点差は3点差に縮んだ</a><div class="meta"><span class="tag">週プレまとめ</span>12月27日</div></article>
+    <article class="post"><a href="#">[スタッツ解説] xGで勝ってたのに負けた、はどこまで言えるのか</a><div class="meta"><span class="tag">スタッツ解説</span>12月26日</div></article>
+    <article class="post"><a href="#">[アーセナル] クリスマス首位6点差は、過去どれくらい優勝したのか</a><div class="meta"><span class="tag red">アーセナル</span>12月26日</div></article>
+  </section>
+
+  <section class="box">
+    <h2><span>■</span> 順位表</h2>
+    <table>
+      <tr><th>#</th><th>クラブ</th><th style="text-align:right">勝点</th></tr>
+      <tr class="top"><td>1</td><td>アーセナル</td><td class="pts">38</td></tr>
+      <tr class="top"><td>2</td><td>マンチェスター・シティ</td><td class="pts">34</td></tr>
+      <tr class="top"><td>3</td><td>ブライトン</td><td class="pts">33</td></tr>
+      <tr class="top"><td>4</td><td>リヴァプール</td><td class="pts">30</td></tr>
+      <tr><td>5</td><td>リーズ</td><td class="pts">27</td></tr>
+      <tr><td>…</td><td></td><td class="pts"></td></tr>
+      <tr class="drop"><td>18</td><td>クリスタル・パレス</td><td class="pts">12</td></tr>
+      <tr class="drop"><td>19</td><td>イプスウィッチ</td><td class="pts">12</td></tr>
+      <tr class="drop"><td>20</td><td>マンチェスター・ユナイテッド</td><td class="pts">11</td></tr>
+    </table>
+    <p class="note">※試作のため一部のみ。実際は全20クラブを表示します。</p>
+  </section>
+
+  <section class="box">
+    <h2><span>■</span> 達成間近の記録</h2>
+    <ul class="plain">
+      <li>ブルーノ：アシストあと1つでアンリに並ぶ</li>
+      <li>ロバートソン：アシスト64で守備選手最多タイ、あと1つで単独</li>
+    </ul>
+  </section>
+
+  <section class="box">
+    <h2><span>■</span> 出場停止と累積警告</h2>
+    <ul class="plain">
+      <li>第17節の出場停止：9人</li>
+      <li>あと1枚で出場停止：35人</li>
+    </ul>
+    <p class="note">公式一覧で確認した数字を置きます。</p>
+  </section>
+
+
+  <section class="box">
+    <h2><span>■</span> リンク</h2>
+    <ul class="plain">
+      <li><a href="https://www.youtube.com/@yukkuri_premier">YouTube「ゆっくりプレミアリーグ」</a></li>
+      <li><a href="#">X（公式アカウント）</a></li>
+      <li><a href="#">TikTok</a></li>
+      <li><a href="#">note</a></li>
+    </ul>
+    <h2 style="margin-top:16px"><span>■</span> データの出典</h2>
+    <ul class="plain">
+      <li><a href="https://www.premierleague.com/">Premier League公式</a></li>
+      <li><a href="https://fbref.com/">FBref</a></li>
+      <li><a href="https://theanalyst.com/">The Analyst（Opta）</a></li>
+      <li><a href="https://www.thefa.com/">FA</a></li>
+    </ul>
+  </section>
+
+  <section class="box">
+    <h2><span>■</span> 日本人選手</h2>
+    <ul class="plain">
+      <li>三笘薫：メンバー外が続く</li>
+      <li>遠藤航、田中碧、鈴木彩艶、守田英正、鎌田大地、冨安健洋、坂元達裕、前田大然の出場状況を一覧で</li>
+    </ul>
+  </section>
+</main>
+<footer>YouTube「<a href="https://www.youtube.com/@yukkuri_premier">ゆっくりプレミアリーグ</a>」の文章版です。</footer>
+<footer>当サイトは非公式のファンサイトです。Premier Leagueおよび各クラブとは関係ありません。</footer>
+</body>
+</html>
