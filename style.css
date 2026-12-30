@@ -228,3 +228,18 @@
 
   /* パソコン版のみ：スマホでは縮小表示 */
   body{min-width:1280px}
+
+/* ロゴ画像ヘッダー（C配置：左=更新日時 中央=ロゴ画像 右=ブログ・YouTube） */
+.logo-header{background:#0a3d2c;color:#f5f0dc}
+.header-grid{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px}
+.logo-header .updated{text-align:left;color:#f5f0dc}
+.logo-header .under{text-align:right}
+.logo-header .under a{color:#7fe3b0}
+.logo-img{display:block;width:560px;max-width:100%;height:auto}
+
+/* 確定ヘッダー画像＋左右に文字を重ねる */
+.logo-header{position:relative;padding:0}
+.header-grid{display:block;position:relative}
+.logo-img{width:100%}
+.logo-header .updated{position:absolute;left:32px;top:50%;transform:translateY(-50%);margin:0}
+.logo-header .under{position:absolute;right:32px;top:50%;transform:translateY(-50%);margin:0;line-height:1.9}
