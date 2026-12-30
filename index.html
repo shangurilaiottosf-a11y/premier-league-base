@@ -308,14 +308,17 @@
     dots[(cur+dir+dots.length)%dots.length].click();
   }
   setInterval(function(){
-    var pages=document.querySelectorAll('.latest-page');
-    if(!pages.length)return;
-    var box=pages[0].parentElement;
+    var box=document.querySelector('.latest-page:not([hidden])');
+    if(!box)return;
     box.style.transition='opacity .35s ease, transform .35s ease';
     box.style.opacity='0';
     box.style.transform='translateY(8px)';
     setTimeout(function(){
       move(1);
+      var nextPage=document.querySelector('.latest-page:not([hidden])');
+      nextPage.style.transition='opacity .35s ease, transform .35s ease';
+      nextPage.style.opacity='1';
+      nextPage.style.transform='none';
       box.style.opacity='1';
       box.style.transform='none';
     },350);
