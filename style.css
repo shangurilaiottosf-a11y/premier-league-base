@@ -243,3 +243,8 @@
 .logo-img{width:100%}
 .logo-header .updated{position:absolute;left:32px;top:50%;transform:translateY(-50%);margin:0}
 .logo-header .under{position:absolute;right:32px;top:50%;transform:translateY(-50%);margin:0;line-height:1.9}
+
+/* ヘッダー画像を横いっぱいに */
+.logo-header .wrap{max-width:none;padding:0}
+.logo-header .updated{font-size:15px;max-width:300px}
+.logo-header .under{font-size:16px}
