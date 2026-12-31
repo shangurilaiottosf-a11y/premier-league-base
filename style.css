@@ -352,3 +352,6 @@ nav{position:relative}
 .featured{background:#0a3d2c;border-left:8px solid #c9a227;border-radius:4px}
 .featured-label{color:#c9a227}
 .featured a{color:#f5f0dc}
+.latest{overflow:hidden}
+.latest-track{display:flex;transition:transform .6s ease}
+.latest-page{flex:0 0 100%}
