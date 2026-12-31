@@ -249,15 +249,26 @@
 .logo-header .updated{font-size:15px;max-width:300px}
 .logo-header .under{font-size:16px}
 .logo-header .wrap{display:block}
+#results-strip{scroll-snap-type:none}
 
-.logo-header .updated{left:auto;right:32px;top:auto;bottom:24px;transform:none;max-width:none;white-space:nowrap;text-align:right}
-.logo-header .under{top:64px;transform:none}
-/* ヘッダー */
-.logo-header .wrap{max-width:none;padding:0;display:block}
+/* 2026-12-30 AIぽさ改善＋確定方向の固定
+   色は深緑・金・生成りに寄せ、公式色の深紫と蛍光緑を使わない。
+   角丸と影を落とし、罫と余白で分ける。 */
+.featured{background:#0a3d2c;color:#f5f0dc;border-left:6px solid #c9a227;border-radius:4px}
+.featured-label{color:#c9a227}
+.featured a{color:#f5f0dc}
+.box{border-radius:4px;box-shadow:none}
+.mark{background:#c9a227;width:10px;height:10px}
+.tag{background:#0a3d2c;border-radius:2px}
+.tag.red,.tag.green{background:#0a3d2c}
+.tag.gold{background:#c9a227;color:#1c1f1a}
+.result-card,.post-card{border-radius:4px}
+nav{border-radius:0}
+.search-toggle{display:inline-flex;align-items:center}
+.search-toggle svg{display:block}
+/* ヘッダー左右・バー・横移動（確定方向） */
 .logo-header .updated{left:auto;right:32px;top:auto;bottom:24px;transform:none;max-width:none;white-space:nowrap;text-align:right;font-size:15px}
 .logo-header .under{top:64px;transform:none;font-size:16px}
-
-/* 横に動かない・バー整理 */
 html,body{overflow-x:hidden}
 .latest-strip{scrollbar-width:none}
 .latest-strip::-webkit-scrollbar{display:none}
@@ -265,4 +276,72 @@ html{scrollbar-width:thin;scrollbar-color:#c9a227 transparent}
 html::-webkit-scrollbar{width:8px}
 html::-webkit-scrollbar-thumb{background:#c9a227;border-radius:4px}
 html::-webkit-scrollbar-track{background:transparent}
-#results-strip{scroll-snap-type:none}
+main .wide{grid-column:1/-1}
+
+/* 2026-12-30 他ページ洗練: 主役を大きく、罫と余白で分ける */
+main:not(.home){grid-template-columns:1fr;max-width:980px}
+main:not(.home) section{border-top:none;padding-top:8px}
+main:not(.home) h2{font-size:34px;line-height:1.3;padding-bottom:14px;border-bottom:3px solid #c9a227;margin-bottom:22px}
+main:not(.home) h3{font-size:19px;color:#0a3d2c;margin:28px 0 8px}
+main:not(.home) table{font-size:17px;background:var(--surface);border:1px solid var(--border)}
+main:not(.home) thead th{background:#0a3d2c;color:#f5f0dc;padding:12px 8px}
+main:not(.home) tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg) 55%,transparent)}
+main:not(.home) td{padding:11px 8px}
+main:not(.home) ul{list-style:none;padding:0}
+main:not(.home) li{padding:12px 4px;border-bottom:1px solid var(--border);margin:0}
+main:not(.home) .note{border-left:3px solid #c9a227;padding-left:14px;margin-top:22px}
+main:not(.home) .box{border:none;background:transparent;padding:0}
+.search-panel input{border-radius:4px}
+.search-panel input:focus{outline:2px solid #c9a227;outline-offset:1px}
+#search-results li a{color:var(--text);text-decoration:none}
+#search-results li a:hover{color:#0a3d2c;text-decoration:underline;text-underline-offset:4px}
+footer{border-top:3px solid #c9a227}
+@media (prefers-color-scheme: dark){main:not(.home) h3{color:#c9a227}}
+
+/* 2026-12-30 スマホ版調整（幅719px以下）。PC版は不変。 */
+@media (max-width:719px){
+  body{min-width:0;font-size:16px;line-height:1.7}
+  .wrap{padding:0 14px}
+  main,main.home{grid-template-columns:1fr;gap:20px;padding:16px 14px 8px}
+  main .wide{grid-column:1/-1}
+  .box{padding:18px 16px}
+  .featured{padding:18px 16px}
+  .featured a{font-size:22px}
+  h2,.box h2{font-size:20px}
+  main:not(.home){max-width:none}
+  main:not(.home) h2{font-size:26px}
+  main:not(.home) table{font-size:15px}
+  main:not(.home) td{padding:9px 5px}
+  /* ヘッダー: ロゴの下にリンクと日時を積む（被らない） */
+  .logo-header .header-grid{display:flex;flex-direction:column}
+  .logo-header .site-title{order:1;margin:0}
+  .logo-header .under{order:2;position:static;transform:none;text-align:center;margin:0;padding:4px 14px 0;line-height:2;font-size:15px}
+  .logo-header .under a{display:inline-block;padding:6px 2px}
+  .logo-header .updated{order:3;position:static;transform:none;text-align:center;white-space:normal;margin:0;padding:2px 14px 14px;font-size:13px}
+  /* ナビ: 横スクロール、タップ44px */
+  nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;gap:2px;padding:6px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav::-webkit-scrollbar{display:none}
+  nav a{flex:none;white-space:nowrap;font-size:16px;padding:12px 14px;min-height:44px;display:inline-flex;align-items:center}
+  .search-toggle{flex:none;width:44px;height:44px;justify-content:center;padding:0}
+  .search-panel input{font-size:16px;padding:14px}
+  #search-results li{padding:0}
+  #search-results li a{display:block;padding:12px 4px;min-height:44px}
+  /* 結果・最新記事 */
+  .result-card{flex-basis:150px}
+  .scroll-btns button{width:44px;height:44px}
+  .post{padding:14px 0}
+  .post a{font-size:17px;display:block;padding:4px 0}
+  .dots{gap:4px}
+  .dot{position:relative}
+  .dot::after{content:"";position:absolute;inset:-16px}
+  /* 次節・表 */
+  .fixture-days{grid-template-columns:1fr}
+  .fixture-day p{font-size:16px;padding:10px 0}
+  .table-summary{font-size:16px}
+  table{font-size:14px}
+  th,td{padding:8px 4px}
+  td.club{word-break:break-word}
+  .tag-list a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px}
+  .depart{min-height:56px}
+  footer{padding:18px 14px 40px}
+}
