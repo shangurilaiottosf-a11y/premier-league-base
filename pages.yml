@@ -1,0 +1,105 @@
+# Pages CMS 設定（https://app.pagescms.org にGitHubでログインして編集）
+# 保存すると data.json がコミットされ、ホームに反映されます。
+content:
+  - name: home
+    label: ホーム
+    type: file
+    path: data.json
+    fields:
+      - name: updated
+        label: 更新日時
+        type: string
+        description: 例）2026年12月29日12時16分更新｜第17節終了時点
+      - name: featured
+        label: 見出し帯
+        type: object
+        fields:
+          - { name: label, label: ラベル, type: string }
+          - { name: title, label: 見出し文, type: string }
+          - { name: url, label: リンク先, type: string }
+      - name: resultsTitle
+        label: 結果の見出し
+        type: string
+        description: 例）第17節の結果
+      - name: results
+        label: 結果（10試合）
+        type: object
+        list: true
+        fields:
+          - { name: date, label: 日付, type: string }
+          - { name: home, label: ホーム（3文字）, type: string }
+          - { name: score, label: スコア, type: string }
+          - { name: away, label: アウェイ（3文字）, type: string }
+      - name: latestArticles
+        label: 最新記事（25件・新しい順）
+        type: object
+        list: true
+        fields:
+          - { name: title, label: タイトル, type: string }
+          - { name: tag, label: タグ, type: string }
+          - name: tagClass
+            label: タグの色
+            type: select
+            options:
+              values:
+                - { value: normal, label: 通常 }
+                - { value: gold, label: 金（記録） }
+                - { value: green, label: 緑（日本人選手） }
+                - { value: red, label: 赤（アーセナル） }
+          - { name: date, label: 日付, type: string }
+          - { name: url, label: リンク先, type: string }
+          - { name: destination, label: 行き先表示, type: string }
+      - name: table
+        label: 順位表（20チーム）
+        type: object
+        list: true
+        fields:
+          - { name: position, label: 順位, type: number }
+          - { name: club, label: クラブ, type: string }
+          - { name: played, label: 試合, type: number }
+          - { name: won, label: 勝, type: number }
+          - { name: drawn, label: 分, type: number }
+          - { name: lost, label: 負, type: number }
+          - { name: goalDifference, label: 得失点差, type: string }
+          - { name: points, label: 勝ち点, type: number }
+      - name: nextFixtures
+        label: 次節
+        type: object
+        fields:
+          - { name: title, label: 見出し, type: string }
+          - name: days
+            label: 日付ごと
+            type: object
+            list: true
+            fields:
+              - { name: date, label: 日付, type: string }
+              - name: matches
+                label: 試合
+                type: object
+                list: true
+                fields:
+                  - { name: time, label: 時刻, type: string }
+                  - { name: match, label: 対戦カード, type: string }
+                  - { name: highlight, label: 太字にする, type: boolean }
+      - name: records
+        label: 記録に近い
+        type: object
+        fields: &list_fields
+          - { name: title, label: 見出し, type: string }
+          - name: items
+            label: 項目
+            type: object
+            list: true
+            fields:
+              - { name: text, label: 本文, type: string }
+              - { name: linkText, label: リンク文字（任意）, type: string }
+              - { name: url, label: リンク先（任意）, type: string }
+              - { name: suffix, label: リンクの後の文字（任意）, type: string }
+      - name: suspensions
+        label: 出場停止
+        type: object
+        fields: *list_fields
+      - name: japanesePlayers
+        label: 日本人選手
+        type: object
+        fields: *list_fields

@@ -14,153 +14,54 @@
 </head>
 <body>
 <header class="logo-header"><div class="wrap header-grid">
-  <p class="updated">2026年12月29日12時16分更新｜第17節終了時点</p>
+  <p class="updated" id="updated-line">読み込み中</p>
   <p class="site-title"><img class="logo-img" src="logo.png" alt="Premier League Base｜プレミアリーグの情報をあなたに"></p>
   <p class="under">ブログ「<a href="https://premier-genzaichi.blogspot.com/" target="_blank" rel="noopener">プレミアリーグの現在地</a>」<br>YouTube「<a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">ゆっくりプレミアリーグ</a>」</p>
 </div></header>
-<div class="wrap"><nav id="pagenav"><a href="index.html" aria-current="page">ホーム</a><a href="table.html">順位表</a><a href="next.html">次節</a><a href="stats.html">個人成績</a><a href="transfers.html">移籍</a><a href="records.html">記録</a><a href="suspensions.html">出場停止</a><a href="japanese.html">日本人選手</a><a href="articles.html">記事一覧</a><button class="search-toggle" type="button" aria-label="探す" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button></nav><div class="search-panel"><input id="site-search" type="search" placeholder="キーワードで探す（例：鎌田、記録、次節）" aria-label="サイト内検索"><ul id="search-results"></ul></div></div>
+<div class="wrap"><nav id="pagenav"><a href="index.html" aria-current="page">ホーム</a><a href="table.html">順位表</a><a href="next.html">次節</a><a href="stats.html">個人成績</a><a href="transfers.html">移籍</a><a href="records.html">記録</a><a href="suspensions.html">出場停止</a><a href="japanese.html">日本人選手</a><a href="articles.html">記事一覧</a><a href="sources.html">出典</a><button class="search-toggle" type="button" aria-label="探す" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button></nav><div class="search-panel"><input id="site-search" type="search" placeholder="キーワードで探す（例：鎌田、記録、次節）" aria-label="サイト内検索"><ul id="search-results"></ul></div></div>
 <main class="home">
-  <!-- 更新箇所: 一番上の見出し。節が終わったら差し替える。 -->
+  <!-- 中身は data.json（Pages CMSで編集）から読み込む -->
   <section class="featured">
-    <p class="featured-label">第17節終了｜ブログへ</p>
-    <a href="https://premier-genzaichi.blogspot.com/" target="_blank" rel="noopener">アーセナルはパレスと1-1、首位の差は4点に。鎌田のアシストで同点</a>
+    <p class="featured-label" id="featured-label"></p>
+    <a id="featured-link" href="https://premier-genzaichi.blogspot.com/" target="_blank" rel="noopener">読み込み中</a>
   </section>
 
-  <!-- 更新箇所: 直近節の結果10試合。横スクロール。節が終わったら差し替える。見本は実結果に差し替える。 -->
   <section class="box wide results">
-    <div class="latest-head"><h2><span class="mark"></span>第17節の結果</h2>
+    <div class="latest-head"><h2><span class="mark"></span><span id="results-title">結果</span></h2>
       <p class="scroll-btns"><button type="button" id="spoiler-toggle" style="width:auto;padding:0 12px">結果を隠す</button><button type="button" id="results-prev" aria-label="前の結果へ">←</button><button type="button" id="results-next" aria-label="次の結果へ">→</button></p>
     </div>
-    <div class="latest-strip" id="results-strip">
-      <article class="result-card"><p class="result-date">12月27日</p><p class="result-score">ARS <strong>1-1</strong> CRY</p></article>
-      <article class="result-card"><p class="result-date">日付</p><p class="result-score">HOM <strong>0-0</strong> AWY</p></article>
-      <article class="result-card"><p class="result-date">日付</p><p class="result-score">HOM <strong>0-0</strong> AWY</p></article>
-      <article class="result-card"><p class="result-date">日付</p><p class="result-score">HOM <strong>0-0</strong> AWY</p></article>
-      <article class="result-card"><p class="result-date">日付</p><p class="result-score">HOM <strong>0-0</strong> AWY</p></article>
-      <article class="result-card"><p class="result-date">日付</p><p class="result-score">HOM <strong>0-0</strong> AWY</p></article>
-      <article class="result-card"><p class="result-date">日付</p><p class="result-score">HOM <strong>0-0</strong> AWY</p></article>
-      <article class="result-card"><p class="result-date">日付</p><p class="result-score">HOM <strong>0-0</strong> AWY</p></article>
-      <article class="result-card"><p class="result-date">日付</p><p class="result-score">HOM <strong>0-0</strong> AWY</p></article>
-      <article class="result-card"><p class="result-date">日付</p><p class="result-score">HOM <strong>0-0</strong> AWY</p></article>
-    </div>
+    <div class="latest-strip" id="results-strip"></div>
   </section>
-<script>
-(function(){
-  var strip=document.getElementById('results-strip');
-  document.getElementById('results-prev').addEventListener('click',function(){strip.scrollBy({left:-560,behavior:'smooth'});});
-  document.getElementById('results-next').addEventListener('click',function(){strip.scrollBy({left:560,behavior:'smooth'});});
-})();
-</script>
 
-  <!-- 更新箇所: 最新記事25件。縦に5件ずつ、5ページ。下のドットで切り替える。新しい記事・動画を1ページ目の一番上に足し、最後を外す。見本タイトルは実記事に差し替える。 -->
   <section class="box latest">
     <h2><span class="mark"></span>最新記事</h2>
-    <div class="latest-page">
-      <article class="post"><a href="records.html">[記録] ブルーノ、年内最後の試合でアシスト1つならエジルに並ぶ</a><p class="meta"><span class="tag gold">記録</span>12月28日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="japanese.html">[日本人選手] 鎌田が同点アシスト、三笘はメンバー外</a><p class="meta"><span class="tag green">日本人選手</span>12月28日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="table.html">[週プレまとめ] シティが34点で追走。首位アーセナルとの差は4点</a><p class="meta"><span class="tag ">週プレまとめ</span>12月28日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="https://www.youtube.com/watch?v=bjRX71N6yqg" target="_blank" rel="noopener">[スタッツ解説] xGで勝ってたのに負けた、はどこまで言えるのか</a><p class="meta"><span class="tag ">スタッツ解説</span>12月26日<span class="dest-label">YouTubeへ</span></p></article>
-      <article class="post"><a href="arsenal.html">[アーセナル] 首位38点、次は12月31日04:30フラム戦</a><p class="meta"><span class="tag red">アーセナル</span>12月28日<span class="dest-label">このサイト内</span></p></article>
-    </div>
-    <div class="latest-page" hidden>
-      <article class="post"><a href="table.html">[週プレまとめ] 記事タイトル見本 6</a><p class="meta"><span class="tag ">週プレまとめ</span>12月25日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="records.html">[記録] 記事タイトル見本 7</a><p class="meta"><span class="tag gold">記録</span>12月25日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="japanese.html">[日本人選手] 記事タイトル見本 8</a><p class="meta"><span class="tag green">日本人選手</span>12月24日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">[スタッツ解説] 記事タイトル見本 9</a><p class="meta"><span class="tag ">スタッツ解説</span>12月24日<span class="dest-label">YouTubeへ</span></p></article>
-      <article class="post"><a href="arsenal.html">[アーセナル] 記事タイトル見本 10</a><p class="meta"><span class="tag red">アーセナル</span>12月23日<span class="dest-label">このサイト内</span></p></article>
-    </div>
-    <div class="latest-page" hidden>
-      <article class="post"><a href="table.html">[週プレまとめ] 記事タイトル見本 11</a><p class="meta"><span class="tag ">週プレまとめ</span>12月23日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="records.html">[記録] 記事タイトル見本 12</a><p class="meta"><span class="tag gold">記録</span>12月22日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="japanese.html">[日本人選手] 記事タイトル見本 13</a><p class="meta"><span class="tag green">日本人選手</span>12月22日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">[スタッツ解説] 記事タイトル見本 14</a><p class="meta"><span class="tag ">スタッツ解説</span>12月21日<span class="dest-label">YouTubeへ</span></p></article>
-      <article class="post"><a href="arsenal.html">[アーセナル] 記事タイトル見本 15</a><p class="meta"><span class="tag red">アーセナル</span>12月21日<span class="dest-label">このサイト内</span></p></article>
-    </div>
-    <div class="latest-page" hidden>
-      <article class="post"><a href="table.html">[週プレまとめ] 記事タイトル見本 16</a><p class="meta"><span class="tag ">週プレまとめ</span>12月20日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="records.html">[記録] 記事タイトル見本 17</a><p class="meta"><span class="tag gold">記録</span>12月20日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="japanese.html">[日本人選手] 記事タイトル見本 18</a><p class="meta"><span class="tag green">日本人選手</span>12月19日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">[スタッツ解説] 記事タイトル見本 19</a><p class="meta"><span class="tag ">スタッツ解説</span>12月19日<span class="dest-label">YouTubeへ</span></p></article>
-      <article class="post"><a href="arsenal.html">[アーセナル] 記事タイトル見本 20</a><p class="meta"><span class="tag red">アーセナル</span>12月18日<span class="dest-label">このサイト内</span></p></article>
-    </div>
-    <div class="latest-page" hidden>
-      <article class="post"><a href="table.html">[週プレまとめ] 記事タイトル見本 21</a><p class="meta"><span class="tag ">週プレまとめ</span>12月18日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="records.html">[記録] 記事タイトル見本 22</a><p class="meta"><span class="tag gold">記録</span>12月17日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="japanese.html">[日本人選手] 記事タイトル見本 23</a><p class="meta"><span class="tag green">日本人選手</span>12月17日<span class="dest-label">このサイト内</span></p></article>
-      <article class="post"><a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">[スタッツ解説] 記事タイトル見本 24</a><p class="meta"><span class="tag ">スタッツ解説</span>12月16日<span class="dest-label">YouTubeへ</span></p></article>
-      <article class="post"><a href="arsenal.html">[アーセナル] 記事タイトル見本 25</a><p class="meta"><span class="tag red">アーセナル</span>12月16日<span class="dest-label">このサイト内</span></p></article>
-    </div>
-    <p class="dots"><button type="button" class="dot active" data-page="0" aria-label="最新記事 1ページ目"></button><button type="button" class="dot" data-page="1" aria-label="最新記事 2ページ目"></button><button type="button" class="dot" data-page="2" aria-label="最新記事 3ページ目"></button><button type="button" class="dot" data-page="3" aria-label="最新記事 4ページ目"></button><button type="button" class="dot" data-page="4" aria-label="最新記事 5ページ目"></button></p>
+    <div id="latest-pages"></div>
+    <p class="dots" id="latest-dots"></p>
     <p class="note"><a href="articles.html">記事一覧へ</a></p>
   </section>
-<script>
-(function(){
-  var pages=document.querySelectorAll('.latest-page'), dots=document.querySelectorAll('.dot');
-  dots.forEach(function(dot){
-    dot.addEventListener('click',function(){
-      var n=Number(dot.dataset.page);
-      pages.forEach(function(page,i){page.hidden=(i!==n);});
-      dots.forEach(function(d,i){d.classList.toggle('active',i===n);});
-    });
-  });
-})();
-</script>
 
-  <!-- 更新箇所: 順位表の要約。上位5つと降格圏3つ。全20クラブは table.html。 -->
   <section class="box table-summary">
     <h2><span class="mark"></span><a href="table.html">順位表 <span class="go">›</span></a></h2>
-    <div class="table-viewport"><div class="table-track"><div class="table-page"><table><thead><tr><th></th><th class="club-head">クラブ</th><th class="pts-head">勝点</th></tr></thead><tbody><tr class="top"><td>1</td><td class="club">アーセナル</td><td class="pts">38</td></tr><tr class="top"><td>2</td><td class="club">マンチェスター・シティ</td><td class="pts">34</td></tr><tr class="top"><td>3</td><td class="club">ブライトン</td><td class="pts">33</td></tr><tr class="top"><td>4</td><td class="club">リヴァプール</td><td class="pts">30</td></tr><tr><td>5</td><td class="club">アストン・ヴィラ</td><td class="pts">28</td></tr><tr><td>6</td><td class="club">リーズ・ユナイテッド</td><td class="pts">27</td></tr><tr><td>7</td><td class="club">ブレントフォード</td><td class="pts">26</td></tr><tr><td>8</td><td class="club">チェルシー</td><td class="pts">26</td></tr><tr><td>9</td><td class="club">ハル・シティ</td><td class="pts">25</td></tr><tr><td>10</td><td class="club">ニューカッスル</td><td class="pts">25</td></tr></tbody></table></div><div class="table-page"><table><thead><tr><th></th><th class="club-head">クラブ</th><th class="pts-head">勝点</th></tr></thead><tbody><tr><td>11</td><td class="club">トッテナム</td><td class="pts">23</td></tr><tr><td>12</td><td class="club">ボーンマス</td><td class="pts">23</td></tr><tr><td>13</td><td class="club">ノッティンガム・フォレスト</td><td class="pts">18</td></tr><tr><td>14</td><td class="club">エヴァートン</td><td class="pts">18</td></tr><tr><td>15</td><td class="club">サンダーランド</td><td class="pts">17</td></tr><tr><td>16</td><td class="club">コヴェントリー・シティ</td><td class="pts">16</td></tr><tr><td>17</td><td class="club">マンチェスター・ユナイテッド</td><td class="pts">14</td></tr><tr class="drop"><td>18</td><td class="club">フラム</td><td class="pts">13</td></tr><tr class="drop"><td>19</td><td class="club">クリスタル・パレス</td><td class="pts">13</td></tr><tr class="drop"><td>20</td><td class="club">イプスウィッチ・タウン</td><td class="pts">13</td></tr></tbody></table></div></div></div>
-    <div class="dots table-dots"><button class="tdot active" data-page="0" aria-label="1〜10位"></button><button class="tdot" data-page="1" aria-label="11〜20位"></button></div>
-    <p class="note"><a href="table.html">順位表の全体へ</a></p>
+    <div class="table-viewport"><div class="table-track" id="table-track"></div></div>
+    <div class="dots table-dots" id="table-dots"></div>
   </section>
 
-  <!-- 更新箇所: 次節。列分けは自動（法則は下のスクリプト冒頭）。日付ごとに .fixture-day を1つ作る。 -->
   <section class="box wide lower">
-    <h2><a href="next.html">次節｜第18節 <span class="go">›</span></a></h2>
-    <div class="fixture-days">
-      <div class="fixture-day">
-        <h3>12月30日（水）</h3>
-        <p><span>04:30</span>ハル・シティ 対 リーズ・ユナイテッド</p>
-        <p><span>04:30</span>トッテナム 対 ブライトン</p>
-        <p><span>05:15</span>エヴァートン 対 マンチェスター・シティ</p>
-      </div>
-      <div class="fixture-day">
-        <h3>12月31日（木）</h3>
-        <p><span>04:30</span>コヴェントリー・シティ 対 ブレントフォード</p>
-        <p><span>04:30</span>クリスタル・パレス 対 ボーンマス</p>
-        <p><span>04:30</span><strong>フラム 対 アーセナル</strong></p>
-        <p><span>04:30</span>マンチェスター・ユナイテッド 対 サンダーランド</p>
-        <p><span>04:30</span>ニューカッスル 対 ノッティンガム・フォレスト</p>
-        <p><span>05:15</span>アストン・ヴィラ 対 リヴァプール</p>
-        <p><span>05:15</span>イプスウィッチ・タウン 対 チェルシー</p>
-      </div>
-    </div>
+    <h2><a href="next.html"><span id="next-title">次節</span> <span class="go">›</span></a></h2>
+    <div class="fixture-days" id="fixture-days"></div>
     <p class="note">詳しくは<a href="next.html">次節ページ</a>へ。</p>
   </section>
   <section class="box lower">
-    <h2><a href="records.html">記録に近い <span class="go">›</span></a></h2>
-    <ul>
-      <li>ブルーノ・フェルナンデス：2026年のリーグ戦アシスト19。あと1つでエジル（2015年・20）に並ぶ</li>
-      <li>アンドリュー・ロバートソン：リーグ通算アシスト64で守備選手最多に並ぶ。あと1つで単独記録</li>
-    </ul>
+    <h2><a href="records.html"><span id="records-title">記録に近い</span> <span class="go">›</span></a></h2>
+    <ul id="records-list"></ul>
   </section>
   <section class="box lower">
-    <h2><a href="suspensions.html">出場停止｜第18節 <span class="go">›</span></a></h2>
-    <ul>
-      <li>ジョアン・ゴメス（アストン・ヴィラ）</li>
-      <li>アドリアン・トリュフェール（ボーンマス）</li>
-      <li>ミロシュ・ケルケズ（リヴァプール）</li>
-      <li>ほか公式確認済み6人。要確認1人は<a href="suspensions.html">出場停止ページ</a>へ</li>
-    </ul>
+    <h2><a href="suspensions.html"><span id="suspensions-title">出場停止</span> <span class="go">›</span></a></h2>
+    <ul id="suspensions-list"></ul>
   </section>
   <section class="box lower">
-    <h2><a href="japanese.html">日本人選手｜第17節 <span class="go">›</span></a></h2>
-    <ul>
-      <li>鎌田大地：先発フル出場、同点アシスト</li>
-      <li>鈴木彩艶：先発フル出場、無失点</li>
-      <li>田中碧、坂元達裕：先発フル出場</li>
-      <li>前田大然：66分から途中出場</li>
-    </ul>
+    <h2><a href="japanese.html"><span id="japanese-title">日本人選手</span> <span class="go">›</span></a></h2>
+    <ul id="japanese-list"></ul>
   </section>
 
   <section class="box lower">
@@ -173,6 +74,7 @@
       <a class="tag" href="next.html">次節</a>
       <a class="tag" href="suspensions.html">出場停止</a>
       <a class="tag" href="arsenal.html">アーセナル</a>
+      <a class="tag" href="sources.html">出典</a>
     </p>
   </section>
   <section class="box wide lower">
@@ -192,6 +94,7 @@
     ["個人成績","stats.html","得点 アシスト 得点王 アシスト王 ランキング ゴール"],
     ["移籍","transfers.html","移籍 補強 新加入 退団 放出 確定 公式発表"],
     ["アーセナル","arsenal.html","首位 勝ち点 フラム"],
+    ["データの出典","sources.html","出典 確認 基準時点"],
     ["ブログ「プレミアリーグの現在地」","https://premier-genzaichi.blogspot.com/","ブログ 記事"],
     ["YouTube「ゆっくりプレミアリーグ」","https://www.youtube.com/@yukkuri_premier","動画 ゆっくり"],
     ["xGで勝ってたのに負けた、はどこまで言えるのか","https://www.youtube.com/watch?v=bjRX71N6yqg","xG スタッツ 動画"]
@@ -217,54 +120,6 @@
     <p><a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">YouTube「ゆっくりプレミアリーグ」へ</a></p>
     <p><a href="https://www.youtube.com/watch?v=bjRX71N6yqg" target="_blank" rel="noopener">xGで勝ってたのに負けた、はどこまで言えるのか（YouTube）</a></p>
   </section>
-<script>
-/* 次節の列分け法則:
-   1. 日付1行＋試合1行で数える。
-   2. その日の試合は割らない（最終節のように1日で10試合を超える場合だけ割る）。
-   3. 日付の境目で2列に分け、長い方の列が短くなる分け方を選ぶ。
-   4. 同じなら左右の差が小さい方を選ぶ。 */
-(function(){
-  var wrap=document.querySelector('.fixture-days');
-  if(!wrap) return;
-  var days=Array.prototype.slice.call(wrap.querySelectorAll('.fixture-day'));
-  function lines(day){return 1+day.querySelectorAll('p').length;}
-  if(days.length===1 && lines(days[0])>10){
-    var day=days[0], ps=Array.prototype.slice.call(day.querySelectorAll('p'));
-    var half=Math.ceil(ps.length/2);
-    var second=document.createElement('div'); second.className='fixture-day';
-    var head=day.querySelector('h3').cloneNode(true); head.textContent+='（続き）';
-    second.appendChild(head);
-    ps.slice(half).forEach(function(p){second.appendChild(p);});
-    wrap.appendChild(second);
-    return;
-  }
-  if(days.length<2) return;
-  var best=null;
-  for(var i=1;i<days.length;i++){
-    var left=days.slice(0,i).reduce(function(s,d){return s+lines(d);},0);
-    var right=days.slice(i).reduce(function(s,d){return s+lines(d);},0);
-    var score=[Math.max(left,right),Math.abs(left-right)];
-    if(!best||score[0]<best.score[0]||(score[0]===best.score[0]&&score[1]<best.score[1])) best={i:i,score:score};
-  }
-  var colL=document.createElement('div'), colR=document.createElement('div');
-  days.forEach(function(day,idx){(idx<best.i?colL:colR).appendChild(day);});
-  wrap.innerHTML=''; wrap.appendChild(colL); wrap.appendChild(colR);
-})();
-</script>
-<script>
-(function(){
-  var section=document.querySelector('.results'), btn=document.getElementById('spoiler-toggle');
-  function apply(hidden){
-    section.classList.toggle('spoiler-hidden',hidden);
-    btn.textContent=hidden?'結果を表示':'結果を隠す';
-    try{localStorage.setItem('plb-hide-results',hidden?'1':'0');}catch(e){}
-  }
-  var saved=false;
-  try{saved=localStorage.getItem('plb-hide-results')==='1';}catch(e){}
-  apply(saved);
-  btn.addEventListener('click',function(){apply(!section.classList.contains('spoiler-hidden'));});
-})();
-</script>
 </main>
 <footer>
   <p>Premier League Base｜プレミアリーグの情報をあなたに<br>
@@ -274,32 +129,142 @@
 </footer>
 <script>
 (function(){
-  var s=document.getElementById('results-strip');
-  if(s){s.innerHTML+=s.innerHTML;var pause=false;s.addEventListener('mouseenter',function(){pause=true;});s.addEventListener('mouseleave',function(){pause=false;});(function flow(){if(!pause){s.scrollLeft+=0.6;if(s.scrollLeft>=s.scrollWidth/2)s.scrollLeft-=s.scrollWidth/2;}requestAnimationFrame(flow);})();}
-  function carousel(trackSel,pageSel,dotSel,boxSel){
-    var track=document.querySelector(trackSel),pages=document.querySelectorAll(pageSel),dots=document.querySelectorAll(dotSel),cur=0;
-    if(!track||!pages.length)return;
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+  function ext(a,url){a.href=url;if(/^https?:\/\//.test(url)){a.target='_blank';a.rel='noopener';}return a;}
+  function chunk(arr,n){var out=[];for(var i=0;i<arr.length;i+=n)out.push(arr.slice(i,i+n));return out;}
+  function carousel(track,pages,dots,box){
+    var cur=0;if(!track||!pages.length)return;
     function show(n){cur=(n+pages.length)%pages.length;track.style.transform='translateX(-'+(cur*100)+'%)';dots.forEach(function(d,i){d.classList.toggle('active',i===cur);});}
     dots.forEach(function(d){d.addEventListener('click',function(){show(Number(d.dataset.page));});});
-    var box=document.querySelector(boxSel),x0=null,mx=null,lock=false,timer=null,hover=false;
-    /* 10秒ごとに切り替え。マウスを乗せている間・指で触れている間は止める */
-    function stop(){clearInterval(timer);}
-    function restart(){stop();timer=setInterval(function(){if(!hover)show(cur+1);},10000);}
-    restart();
-    dots.forEach(function(d){d.addEventListener('click',restart);});
+    if(pages.length>1)setInterval(function(){show(cur+1);},6000);
+    var x0=null,mx=null,lock=false;
     if(box){
-      box.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hover=true;});
-      box.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse'){hover=false;restart();}});
-      box.addEventListener('touchstart',stop,{passive:true});
-      box.addEventListener('touchend',restart,{passive:true});
-      box.addEventListener('touchcancel',restart,{passive:true});
+      box.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+      box.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>=40)show(cur+(dx<0?1:-1));},{passive:true});
+      box.addEventListener('mousedown',function(e){mx=e.clientX;});
+      box.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>=40)show(cur+(dx<0?1:-1));});
+      box.addEventListener('wheel',function(e){if(Math.abs(e.deltaX)<30||lock)return;lock=true;setTimeout(function(){lock=false;},600);show(cur+(e.deltaX>0?1:-1));},{passive:true});
     }
-    if(box){box.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});box.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>=40)show(cur+(dx<0?1:-1));},{passive:true});box.addEventListener('mousedown',function(e){mx=e.clientX;});box.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>=40)show(cur+(dx<0?1:-1));});box.addEventListener('wheel',function(e){if(Math.abs(e.deltaX)<30||lock)return;lock=true;setTimeout(function(){lock=false;},600);show(cur+(e.deltaX>0?1:-1));},{passive:true});}
   }
-  var pages=document.querySelectorAll('.latest-page');
-  if(pages.length){var track=document.createElement('div');track.className='latest-track';var vp=document.createElement('div');vp.className='latest-viewport';pages[0].parentElement.insertBefore(vp,pages[0]);vp.appendChild(track);pages.forEach(function(p){p.hidden=false;track.appendChild(p);});}
-  carousel('.latest-track','.latest-page','.dot','.latest');
-  carousel('.table-track','.table-page','.tdot','.table-summary');
+  function dotsInto(container,count,cls,label){
+    var dots=[];
+    for(var i=0;i<count;i++){var b=el('button',cls+(i===0?' active':''));b.type='button';b.dataset.page=i;b.setAttribute('aria-label',label(i));container.appendChild(b);dots.push(b);}
+    return dots;
+  }
+  function balanceFixtures(wrap){
+    var days=Array.prototype.slice.call(wrap.querySelectorAll('.fixture-day'));
+    function lines(day){return 1+day.querySelectorAll('p').length;}
+    if(days.length===1&&lines(days[0])>10){
+      var day=days[0],ps=Array.prototype.slice.call(day.querySelectorAll('p')),half=Math.ceil(ps.length/2);
+      var second=el('div','fixture-day'),head=day.querySelector('h3').cloneNode(true);
+      head.textContent+='（続き）';second.appendChild(head);
+      ps.slice(half).forEach(function(p){second.appendChild(p);});
+      wrap.appendChild(second);return;
+    }
+    if(days.length<2)return;
+    var best=null;
+    for(var i=1;i<days.length;i++){
+      var left=days.slice(0,i).reduce(function(s,d){return s+lines(d);},0);
+      var right=days.slice(i).reduce(function(s,d){return s+lines(d);},0);
+      var score=[Math.max(left,right),Math.abs(left-right)];
+      if(!best||score[0]<best.score[0]||(score[0]===best.score[0]&&score[1]<best.score[1]))best={i:i,score:score};
+    }
+    var colL=el('div'),colR=el('div');
+    days.forEach(function(day,idx){(idx<best.i?colL:colR).appendChild(day);});
+    wrap.innerHTML='';wrap.appendChild(colL);wrap.appendChild(colR);
+  }
+  function renderList(id,section,titleId){
+    document.getElementById(titleId).textContent=section.title;
+    var ul=document.getElementById(id);
+    section.items.forEach(function(item){
+      var li=el('li',null,item.text);
+      if(item.url&&item.linkText){li.appendChild(ext(el('a',null,item.linkText),item.url));}
+      if(item.suffix)li.appendChild(document.createTextNode(item.suffix));
+      ul.appendChild(li);
+    });
+  }
+  fetch('data.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(d){
+    document.getElementById('updated-line').textContent=d.updated;
+    document.getElementById('featured-label').textContent=d.featured.label;
+    var fl=document.getElementById('featured-link');fl.textContent=d.featured.title;ext(fl,d.featured.url);
+    document.getElementById('results-title').textContent=d.resultsTitle;
+    var strip=document.getElementById('results-strip');
+    d.results.forEach(function(m){
+      var card=el('article','result-card');
+      card.appendChild(el('p','result-date',m.date));
+      var score=el('p','result-score',m.home+' ');
+      score.appendChild(el('strong',null,m.score));
+      score.appendChild(document.createTextNode(' '+m.away));
+      card.appendChild(score);strip.appendChild(card);
+    });
+    document.getElementById('results-prev').addEventListener('click',function(){strip.scrollBy({left:-560,behavior:'smooth'});});
+    document.getElementById('results-next').addEventListener('click',function(){strip.scrollBy({left:560,behavior:'smooth'});});
+    var section=document.querySelector('.results'),btn=document.getElementById('spoiler-toggle');
+    function apply(hidden){section.classList.toggle('spoiler-hidden',hidden);btn.textContent=hidden?'結果を表示':'結果を隠す';try{localStorage.setItem('plb-hide-results',hidden?'1':'0');}catch(e){}}
+    var saved=false;try{saved=localStorage.getItem('plb-hide-results')==='1';}catch(e){}
+    apply(saved);
+    btn.addEventListener('click',function(){apply(!section.classList.contains('spoiler-hidden'));});
+    strip.innerHTML+=strip.innerHTML;
+    var pause=false;
+    strip.addEventListener('mouseenter',function(){pause=true;});
+    strip.addEventListener('mouseleave',function(){pause=false;});
+    (function flow(){if(!pause&&strip.scrollWidth>0){strip.scrollLeft+=0.6;if(strip.scrollLeft>=strip.scrollWidth/2)strip.scrollLeft-=strip.scrollWidth/2;}requestAnimationFrame(flow);})();
+    // latest articles: 5 per page carousel
+    var latestWrap=document.getElementById('latest-pages');
+    var vp=el('div','latest-viewport'),track=el('div','latest-track');vp.appendChild(track);latestWrap.appendChild(vp);
+    var latestPages=chunk(d.latestArticles,5).map(function(items){
+      var page=el('div','latest-page');
+      items.forEach(function(a){
+        var post=el('article','post');
+        post.appendChild(ext(el('a',null,a.title),a.url));
+        var meta=el('p','meta');
+        meta.appendChild(el('span','tag'+(a.tagClass&&a.tagClass!=='normal'?' '+a.tagClass:''),a.tag));
+        meta.appendChild(document.createTextNode(a.date));
+        meta.appendChild(el('span','dest-label',a.destination));
+        post.appendChild(meta);page.appendChild(post);
+      });
+      track.appendChild(page);return page;
+    });
+    var latestDots=dotsInto(document.getElementById('latest-dots'),latestPages.length,'dot',function(i){return '最新記事 '+(i+1)+'ページ目';});
+    carousel(track,latestPages,latestDots,document.querySelector('.latest'));
+    // table: 10+10 carousel
+    var tableTrack=document.getElementById('table-track');
+    var tablePages=chunk(d.table,10).map(function(rows){
+      var page=el('div','table-page'),table=el('table');
+      table.innerHTML='<thead><tr><th></th><th class="club-head">クラブ</th><th class="pts-head">勝点</th></tr></thead>';
+      var tbody=el('tbody');
+      rows.forEach(function(r){
+        var tr=el('tr',r.position<=4?'top':(r.position>=18?'drop':''));
+        tr.appendChild(el('td',null,String(r.position)));
+        tr.appendChild(el('td','club',r.club));
+        tr.appendChild(el('td','pts',String(r.points)));
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);page.appendChild(table);tableTrack.appendChild(page);return page;
+    });
+    var tableDots=dotsInto(document.getElementById('table-dots'),tablePages.length,'tdot',function(i){return (i*10+1)+'〜'+((i+1)*10)+'位';});
+    carousel(tableTrack,tablePages,tableDots,document.querySelector('.table-summary'));
+    // next fixtures
+    document.getElementById('next-title').textContent=d.nextFixtures.title;
+    var fixtures=document.getElementById('fixture-days');
+    d.nextFixtures.days.forEach(function(day){
+      var box=el('div','fixture-day');
+      box.appendChild(el('h3',null,day.date));
+      day.matches.forEach(function(m){
+        var p=el('p');p.appendChild(el('span',null,m.time));
+        p.appendChild(m.highlight?el('strong',null,m.match):document.createTextNode(m.match));
+        box.appendChild(p);
+      });
+      fixtures.appendChild(box);
+    });
+    balanceFixtures(fixtures);
+    renderList('records-list',d.records,'records-title');
+    renderList('suspensions-list',d.suspensions,'suspensions-title');
+    renderList('japanese-list',d.japanesePlayers,'japanese-title');
+  }).catch(function(err){
+    console.error('data.jsonの読み込みに失敗しました',err);
+    document.getElementById('updated-line').textContent='データの読み込みに失敗しました';
+  });
 })();
 </script>
 </body>
