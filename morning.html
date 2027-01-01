@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>朝刊｜Premier League Base</title>
+<title>プレミア朝刊｜Premier League Base</title>
 <meta name="description" content="Premier League Base。プレミアリーグの情報をあなたに。ブログ「プレミアリーグの現在地」とYouTube「ゆっくりプレミアリーグ」の入口です。非公式ファンサイト。">
-<meta property="og:title" content="朝刊｜Premier League Base">
+<meta property="og:title" content="プレミア朝刊｜Premier League Base">
 <meta property="og:description" content="プレミアリーグの情報をあなたに。ブログ「プレミアリーグの現在地」とYouTube「ゆっくりプレミアリーグ」の入口です。非公式ファンサイト。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
@@ -44,7 +44,7 @@ fetch('morning.json').then(r=>r.json()).then(items=>{
  const it=items.find(x=>x.date===q)||items[0];
  document.title=it.title+'｜Premier League Base';
  const d=new Date(it.date+'T00:00:00');
- document.getElementById('m-date').textContent=(d.getMonth()+1)+'月'+d.getDate()+'日の朝刊';
+ document.getElementById('m-date').textContent=(d.getMonth()+1)+'月'+d.getDate()+'日のプレミア朝刊';
  const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const main=it.stories[0], rest=it.stories.slice(1);
  let h='<article class="m-main"><span class="m-label">'+esc(main.category)+'</span><h2>'+esc(main.headline)+'</h2><p class="m-summary">'+esc(main.summary)+'</p>'+main.body+'<p class="m-sources">'+main.sources+'</p></article>';
@@ -91,4 +91,5 @@ fetch('morning.json').then(r=>r.json()).then(items=>{
 </script>
 </body>
 </html>
+
 
