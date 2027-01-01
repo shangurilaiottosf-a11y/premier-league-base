@@ -70,6 +70,30 @@
   ],
   "latestArticles": [
     {
+      "title": "[朝刊] 1月1日の朝刊",
+      "tag": "朝刊",
+      "tagClass": "gold",
+      "date": "1月1日",
+      "url": "morning.html?date=2027-01-01",
+      "destination": "このサイト内"
+    },
+    {
+      "title": "[朝刊] 12月31日の朝刊",
+      "tag": "朝刊",
+      "tagClass": "gold",
+      "date": "12月31日",
+      "url": "morning.html?date=2026-12-31",
+      "destination": "このサイト内"
+    },
+    {
+      "title": "[朝刊] 12月30日の朝刊",
+      "tag": "朝刊",
+      "tagClass": "gold",
+      "date": "12月30日",
+      "url": "morning.html?date=2026-12-30",
+      "destination": "このサイト内"
+    },
+    {
       "title": "[記録] ブルーノ、2026年アシスト19で確定。エジルに1つ届かず",
       "tag": "記録",
       "tagClass": "gold",
