@@ -36,7 +36,7 @@ body.article nav{font-size:15px}
   <p class="site-title"><img class="logo-img" src="logo.png" alt="Premier League Base｜プレミアリーグの情報をあなたに"></p>
   <p class="under">ブログ「<a href="https://premier-genzaichi.blogspot.com/" target="_blank" rel="noopener">プレミアリーグの現在地</a>」<br>YouTube「<a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">ゆっくりプレミアリーグ</a>」</p>
 </div></header>
-<div class="wrap"><nav id="pagenav"><a href="index.html">ホーム</a><a href="table.html">順位表</a><a href="next.html">次節</a><a href="stats.html">個人成績</a><a href="transfers.html">移籍</a><a href="records.html">記録</a><a href="suspensions.html">出場停止</a><a href="japanese.html">日本人選手</a><a href="articles.html" aria-current="page">記事一覧</a><a href="sources.html">出典</a><button class="search-toggle" type="button" aria-label="探す" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button></nav><div class="search-panel"><input id="site-search" type="search" placeholder="キーワードで探す（例：鎌田、記録、次節）" aria-label="サイト内検索"><ul id="search-results"></ul></div></div>
+<div class="wrap"><nav id="pagenav"><a href="index.html">ホーム</a><a href="table.html">順位表</a><a href="next.html">次節</a><a href="stats.html">個人成績</a><a href="transfers.html">移籍</a><a href="records.html">記録</a><a href="suspensions.html">出場停止</a><a href="japanese.html">日本人選手</a><a href="articles.html" aria-current="page">記事一覧</a><button class="search-toggle" type="button" aria-label="探す" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button></nav><div class="search-panel"><input id="site-search" type="search" placeholder="キーワードで探す（例：鎌田、記録、次節）" aria-label="サイト内検索"><ul id="search-results"></ul></div></div>
 <main><section class="box wide"><p class="m-date" id="m-date"></p><div id="m-body">読み込み中…</div><p class="m-note">数字は出典付きで未検証、移籍金は報道ベースです。</p><p><a href="articles.html">記事一覧へ戻る</a></p></section></main>
 <script>
 fetch('morning.json').then(r=>r.json()).then(items=>{
@@ -70,7 +70,6 @@ fetch('morning.json').then(r=>r.json()).then(items=>{
     ["個人成績","stats.html","得点 アシスト 得点王 アシスト王 ランキング ゴール"],
     ["移籍","transfers.html","移籍 補強 新加入 退団 放出 確定 公式発表"],
     ["アーセナル","arsenal.html","首位 勝ち点 フラム"],
-    ["データの出典","sources.html","出典 確認 基準時点"],
     ["ブログ「プレミアリーグの現在地」","https://premier-genzaichi.blogspot.com/","ブログ 記事"],
     ["YouTube「ゆっくりプレミアリーグ」","https://www.youtube.com/@yukkuri_premier","動画 ゆっくり"],
     ["xGで勝ってたのに負けた、はどこまで言えるのか","https://www.youtube.com/watch?v=bjRX71N6yqg","xG スタッツ 動画"]
@@ -92,3 +91,4 @@ fetch('morning.json').then(r=>r.json()).then(items=>{
 </script>
 </body>
 </html>
+
