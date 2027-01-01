@@ -1,5 +1,4 @@
-
-  :root{--bg:#e8e6df;--surface:#ffffff;--text:#1c1f1a;--muted:#5d6358;--accent:#0b5c36;--warn:#a4231b;--border:#c9c5b8;--board:#1c1f1a;--board-text:#f7f5ef}
+:root{--bg:#e8e6df;--surface:#ffffff;--text:#1c1f1a;--muted:#5d6358;--accent:#0b5c36;--warn:#a4231b;--border:#c9c5b8;--board:#1c1f1a;--board-text:#f7f5ef}
   @media (prefers-color-scheme: dark){:root{--bg:#0d1510;--surface:#232b24;--text:#eceade;--muted:#a8ada0;--accent:#5fc98d;--warn:#ff9a8f;--border:#46544a;--board:#eceade;--board-text:#1c1f1a}}
   *{box-sizing:border-box} html{scroll-behavior:smooth}
   body{margin:0;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-size:17px;line-height:1.75;color:var(--text);background:var(--bg)}
@@ -227,7 +226,6 @@
   #search-results li{padding:8px 4px;border-bottom:1px solid var(--border)}
 
   /* パソコン版のみ：スマホでは縮小表示 */
-  body{min-width:1280px}
 
 /* ロゴ画像ヘッダー（C配置：左=更新日時 中央=ロゴ画像 右=ブログ・YouTube） */
 .logo-header{background:#0a3d2c;color:#f5f0dc}
@@ -363,3 +361,24 @@ nav{position:relative;justify-content:flex-end;padding-right:72px}
 .tdot.active{background:#0a3d2c}
 .grid-2{align-items:stretch}
 .grid-2>.box{height:100%}
+
+/* 2027-01-01 画面幅の崩れ・文字の読みやすさ */
+main.home>*{min-width:0}
+.logo-header .under{color:#f5f0dc}
+@media(min-width:720px){
+  main.home{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+  #pagenav{flex-wrap:nowrap;column-gap:0;justify-content:space-between;overflow-x:auto}
+  #pagenav a{white-space:nowrap;margin:0;padding-left:8px;padding-right:8px;font-size:14px}
+}
+@media(min-width:720px) and (max-width:1279px){
+  .logo-header .header-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;padding-bottom:10px}
+  .logo-header .header-grid>.site-title{order:-1;width:100%;max-width:520px;margin:0 auto}
+  .logo-header .updated,.logo-header .under{position:static;transform:none;margin:0;width:100%;text-align:center}
+}
+@media(max-width:719px){
+  main.home{grid-template-columns:minmax(0,1fr)}
+  #pagenav{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto}
+  #pagenav a{white-space:nowrap;flex:none}
+  #pagenav .search-toggle{background:var(--surface)}
+  #spoiler-toggle{white-space:nowrap}
+}
