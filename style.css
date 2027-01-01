@@ -355,3 +355,5 @@ nav{position:relative}
 .latest{overflow:hidden}
 .latest-track{display:flex;transition:transform .6s ease}
 .latest-page{flex:0 0 100%}
+.grid-2{display:grid;align-items:stretch}
+.grid-2>.box{display:flex;flex-direction:column;height:100%}
