@@ -11,22 +11,45 @@
 <meta property="og:locale" content="ja_JP">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.png">
-<style>.morning-summary{background:#f5f0dc;color:#1c1f1a;border-left:6px solid #c9a227;padding:12px 16px;margin:16px 0}.morning-summary h2,.morning-summary li,.morning-summary p{color:#1c1f1a}.morning-summary li{border-bottom:1px solid #c9c5b8}.morning-summary ul{margin:8px 0;padding-left:20px;line-height:1.7}.morning-item{border-top:1px solid #c9c5b8;padding:10px 0}.morning-item summary{cursor:pointer;font-weight:700;font-size:17px;line-height:1.5}.morning-item p{line-height:1.8}</style></head>
-<body>
+<style>
+body.article .logo-header .updated,body.article .logo-header .under{display:none}
+body.article .logo-img{max-height:64px;width:auto}
+body.article nav{font-size:15px}
+.m-date{font-size:14px;letter-spacing:.08em;opacity:.75;margin:0}
+.m-main h2{font-size:32px;line-height:1.35;margin:6px 0}
+.m-label{display:inline-block;font-size:12px;font-weight:700;border:1px solid #c9a227;color:#c9a227;padding:1px 8px;border-radius:3px;margin-right:8px;vertical-align:middle}
+.m-summary{opacity:.85;line-height:1.6;margin:4px 0}
+.m-main .m-summary{font-size:17px}
+.m-main p{line-height:1.85}
+.m-sources{font-size:14px;opacity:.85}
+.m-rest{border-top:2px solid #c9a227;margin-top:20px}
+.m-item{border-bottom:1px solid #c9c5b8;padding:12px 0}
+.m-item summary{cursor:pointer;font-weight:700;font-size:17px;line-height:1.5;list-style:none}
+.m-item .m-summary{font-size:14px;margin-left:2px}
+.m-item p{line-height:1.8}
+.m-note{font-size:12px;opacity:.7}
+@media(max-width:719px){.m-main h2{font-size:25px}body.article .logo-img{max-height:48px}}
+</style></head>
+<body class="article">
 <header class="logo-header"><div class="wrap header-grid">
   <p class="updated">2026年12月29日12時16分更新｜第17節終了時点</p>
   <p class="site-title"><img class="logo-img" src="logo.png" alt="Premier League Base｜プレミアリーグの情報をあなたに"></p>
   <p class="under">ブログ「<a href="https://premier-genzaichi.blogspot.com/" target="_blank" rel="noopener">プレミアリーグの現在地</a>」<br>YouTube「<a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">ゆっくりプレミアリーグ</a>」</p>
 </div></header>
 <div class="wrap"><nav id="pagenav"><a href="index.html">ホーム</a><a href="table.html">順位表</a><a href="next.html">次節</a><a href="stats.html">個人成績</a><a href="transfers.html">移籍</a><a href="records.html">記録</a><a href="suspensions.html">出場停止</a><a href="japanese.html">日本人選手</a><a href="articles.html" aria-current="page">記事一覧</a><a href="sources.html">出典</a><button class="search-toggle" type="button" aria-label="探す" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button></nav><div class="search-panel"><input id="site-search" type="search" placeholder="キーワードで探す（例：鎌田、記録、次節）" aria-label="サイト内検索"><ul id="search-results"></ul></div></div>
-<main><section class="box wide"><h2 id="m-title">朝刊</h2><p class="note">毎朝のプレミアリーグまとめです。数字は出典付きで未検証、移籍金は報道ベースです。</p><div id="m-body">読み込み中…</div><p><a href="articles.html">記事一覧へ戻る</a></p></section></main>
+<main><section class="box wide"><p class="m-date" id="m-date"></p><div id="m-body">読み込み中…</div><p class="m-note">数字は出典付きで未検証、移籍金は報道ベースです。</p><p><a href="articles.html">記事一覧へ戻る</a></p></section></main>
 <script>
 fetch('morning.json').then(r=>r.json()).then(items=>{
  const q=new URLSearchParams(location.search).get('date');
  const it=items.find(x=>x.date===q)||items[0];
  document.title=it.title+'｜Premier League Base';
- document.getElementById('m-title').textContent=it.title;
- document.getElementById('m-body').innerHTML=it.html;
+ const d=new Date(it.date+'T00:00:00');
+ document.getElementById('m-date').textContent=(d.getMonth()+1)+'月'+d.getDate()+'日の朝刊';
+ const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const main=it.stories[0], rest=it.stories.slice(1);
+ let h='<article class="m-main"><span class="m-label">'+esc(main.category)+'</span><h2>'+esc(main.headline)+'</h2><p class="m-summary">'+esc(main.summary)+'</p>'+main.body+'<p class="m-sources">'+main.sources+'</p></article>';
+ h+='<div class="m-rest">'+rest.map(s=>'<details class="m-item"><summary><span class="m-label">'+esc(s.category)+'</span>'+esc(s.headline)+'</summary><p class="m-summary">'+esc(s.summary)+'</p>'+s.body+'<p class="m-sources">'+s.sources+'</p></details>').join('')+'</div>';
+ document.getElementById('m-body').innerHTML=h;
 });
 </script>
 <footer>
