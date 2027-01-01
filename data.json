@@ -1,71 +1,71 @@
 {
   "updated": "2026年12月29日12時16分更新｜第17節終了時点",
   "featured": {
-    "label": "第17節終了｜ブログへ",
+    "label": "第18節",
     "title": "アーセナルはパレスと1-1、首位の差は4点に。鎌田のアシストで同点",
     "url": "https://premier-genzaichi.blogspot.com/"
   },
-  "resultsTitle": "第17節の結果",
+  "resultsTitle": "第18節の結果",
   "results": [
     {
-      "date": "12月27日",
-      "home": "ARS",
+      "date": "12月30日",
+      "home": "HUL",
+      "score": "0-5",
+      "away": "LEE"
+    },
+    {
+      "date": "12月30日",
+      "home": "TOT",
       "score": "1-1",
-      "away": "CRY"
+      "away": "BHA"
     },
     {
-      "date": "日付",
-      "home": "HOM",
+      "date": "12月30日",
+      "home": "EVE",
       "score": "0-0",
-      "away": "AWY"
+      "away": "MCI"
     },
     {
-      "date": "日付",
-      "home": "HOM",
-      "score": "0-0",
-      "away": "AWY"
+      "date": "12月31日",
+      "home": "COV",
+      "score": "1-3",
+      "away": "BRE"
     },
     {
-      "date": "日付",
-      "home": "HOM",
-      "score": "0-0",
-      "away": "AWY"
+      "date": "12月31日",
+      "home": "CRY",
+      "score": "0-2",
+      "away": "BOU"
     },
     {
-      "date": "日付",
-      "home": "HOM",
-      "score": "0-0",
-      "away": "AWY"
+      "date": "12月31日",
+      "home": "FUL",
+      "score": "1-2",
+      "away": "ARS"
     },
     {
-      "date": "日付",
-      "home": "HOM",
-      "score": "0-0",
-      "away": "AWY"
+      "date": "12月31日",
+      "home": "MUN",
+      "score": "2-0",
+      "away": "SUN"
     },
     {
-      "date": "日付",
-      "home": "HOM",
-      "score": "0-0",
-      "away": "AWY"
+      "date": "12月31日",
+      "home": "NEW",
+      "score": "2-2",
+      "away": "NFO"
     },
     {
-      "date": "日付",
-      "home": "HOM",
-      "score": "0-0",
-      "away": "AWY"
+      "date": "12月31日",
+      "home": "AVL",
+      "score": "2-5",
+      "away": "LIV"
     },
     {
-      "date": "日付",
-      "home": "HOM",
-      "score": "0-0",
-      "away": "AWY"
-    },
-    {
-      "date": "日付",
-      "home": "HOM",
-      "score": "0-0",
-      "away": "AWY"
+      "date": "12月31日",
+      "home": "IPS",
+      "score": "0-4",
+      "away": "CHE"
     }
   ],
   "latestArticles": [
@@ -106,166 +106,6 @@
       "tag": "アーセナル",
       "tagClass": "red",
       "date": "12月28日",
-      "url": "arsenal.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[週プレまとめ] 記事タイトル見本 6",
-      "tag": "週プレまとめ",
-      "tagClass": "normal",
-      "date": "12月25日",
-      "url": "table.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[記録] 記事タイトル見本 7",
-      "tag": "記録",
-      "tagClass": "gold",
-      "date": "12月25日",
-      "url": "records.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[日本人選手] 記事タイトル見本 8",
-      "tag": "日本人選手",
-      "tagClass": "green",
-      "date": "12月24日",
-      "url": "japanese.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[スタッツ解説] 記事タイトル見本 9",
-      "tag": "スタッツ解説",
-      "tagClass": "normal",
-      "date": "12月24日",
-      "url": "https://www.youtube.com/@yukkuri_premier",
-      "destination": "YouTubeへ"
-    },
-    {
-      "title": "[アーセナル] 記事タイトル見本 10",
-      "tag": "アーセナル",
-      "tagClass": "red",
-      "date": "12月23日",
-      "url": "arsenal.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[週プレまとめ] 記事タイトル見本 11",
-      "tag": "週プレまとめ",
-      "tagClass": "normal",
-      "date": "12月23日",
-      "url": "table.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[記録] 記事タイトル見本 12",
-      "tag": "記録",
-      "tagClass": "gold",
-      "date": "12月22日",
-      "url": "records.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[日本人選手] 記事タイトル見本 13",
-      "tag": "日本人選手",
-      "tagClass": "green",
-      "date": "12月22日",
-      "url": "japanese.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[スタッツ解説] 記事タイトル見本 14",
-      "tag": "スタッツ解説",
-      "tagClass": "normal",
-      "date": "12月21日",
-      "url": "https://www.youtube.com/@yukkuri_premier",
-      "destination": "YouTubeへ"
-    },
-    {
-      "title": "[アーセナル] 記事タイトル見本 15",
-      "tag": "アーセナル",
-      "tagClass": "red",
-      "date": "12月21日",
-      "url": "arsenal.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[週プレまとめ] 記事タイトル見本 16",
-      "tag": "週プレまとめ",
-      "tagClass": "normal",
-      "date": "12月20日",
-      "url": "table.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[記録] 記事タイトル見本 17",
-      "tag": "記録",
-      "tagClass": "gold",
-      "date": "12月20日",
-      "url": "records.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[日本人選手] 記事タイトル見本 18",
-      "tag": "日本人選手",
-      "tagClass": "green",
-      "date": "12月19日",
-      "url": "japanese.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[スタッツ解説] 記事タイトル見本 19",
-      "tag": "スタッツ解説",
-      "tagClass": "normal",
-      "date": "12月19日",
-      "url": "https://www.youtube.com/@yukkuri_premier",
-      "destination": "YouTubeへ"
-    },
-    {
-      "title": "[アーセナル] 記事タイトル見本 20",
-      "tag": "アーセナル",
-      "tagClass": "red",
-      "date": "12月18日",
-      "url": "arsenal.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[週プレまとめ] 記事タイトル見本 21",
-      "tag": "週プレまとめ",
-      "tagClass": "normal",
-      "date": "12月18日",
-      "url": "table.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[記録] 記事タイトル見本 22",
-      "tag": "記録",
-      "tagClass": "gold",
-      "date": "12月17日",
-      "url": "records.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[日本人選手] 記事タイトル見本 23",
-      "tag": "日本人選手",
-      "tagClass": "green",
-      "date": "12月17日",
-      "url": "japanese.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[スタッツ解説] 記事タイトル見本 24",
-      "tag": "スタッツ解説",
-      "tagClass": "normal",
-      "date": "12月16日",
-      "url": "https://www.youtube.com/@yukkuri_premier",
-      "destination": "YouTubeへ"
-    },
-    {
-      "title": "[アーセナル] 記事タイトル見本 25",
-      "tag": "アーセナル",
-      "tagClass": "red",
-      "date": "12月16日",
       "url": "arsenal.html",
       "destination": "このサイト内"
     }

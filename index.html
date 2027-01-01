@@ -149,6 +149,7 @@
   function dotsInto(container,count,cls,label){
     var dots=[];
     for(var i=0;i<count;i++){var b=el('button',cls+(i===0?' active':''));b.type='button';b.dataset.page=i;b.setAttribute('aria-label',label(i));container.appendChild(b);dots.push(b);}
+    if(count<=1)container.style.display='none';
     return dots;
   }
   function balanceFixtures(wrap){
