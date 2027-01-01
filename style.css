@@ -382,3 +382,30 @@ main.home>*{min-width:0}
   #pagenav .search-toggle{background:var(--surface)}
   #spoiler-toggle{white-space:nowrap}
 }
+/* ヘッダーを低くする */
+.logo-header{background:#093427}
+@media(min-width:1280px){.logo-header .logo-img{width:100%;max-width:760px;margin:0 auto}}
+@media(max-width:719px){
+  .logo-header .under{padding:2px 14px 0;line-height:1.5;font-size:14px}
+  .logo-header .under a{padding:4px 2px}
+  .logo-header .updated{font-size:12px;padding:2px 14px 0;margin:0}
+  .logo-header .header-grid{gap:0;padding-bottom:8px}
+  .results .latest-head{flex-wrap:wrap;gap:8px}
+  .results .latest-head h2{white-space:nowrap}
+}
+
+/* 結果の帯を細くする */
+main.home .results{padding:10px 18px 6px}
+.results .latest-head{margin:0 0 6px}
+.results .latest-head h2{font-size:18px;margin:0}
+.results .latest-head p{margin:0}
+.results .latest-head button{min-height:32px;height:32px;padding-top:0;padding-bottom:0;font-size:14px}
+.results .latest-strip{gap:10px;padding:0 2px 4px}
+.results .result-card{display:flex;align-items:baseline;gap:10px;padding:6px 12px;min-height:0;white-space:nowrap}
+.results .result-card p{margin:0}
+main.home{row-gap:16px}
+/* 横に並ぶ箱の上下の端を揃える */
+@media(min-width:720px){
+  main.home{align-items:stretch}
+  main.home>.box{margin:0}
+}
