@@ -409,3 +409,8 @@ main.home{row-gap:16px}
   main.home{align-items:stretch}
   main.home>.box{margin:0}
 }
+
+/* 順位表の丸：最新記事の丸と同じ見た目にして、暗い背景でも選択中が分かるように */
+.tdot{width:12px;height:12px;border:1px solid var(--muted);background:transparent;position:relative}
+.tdot.active{background:var(--accent);border-color:var(--accent)}
+.tdot::after{content:"";position:absolute;inset:-6px}
