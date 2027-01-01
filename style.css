@@ -414,3 +414,12 @@ main.home{row-gap:16px}
 .tdot{width:12px;height:12px;border:1px solid var(--muted);background:transparent;position:relative}
 .tdot.active{background:var(--accent);border-color:var(--accent)}
 .tdot::after{content:"";position:absolute;inset:-6px}
+/* 最新記事と順位表：丸とリンクの高さを揃える */
+main.home>.latest,main.home>.table-summary{display:flex;flex-direction:column}
+.latest>.dots,.table-summary>.table-dots{margin-top:auto;padding-top:14px;margin-bottom:0}
+.latest>.note,.table-summary>.note{margin:14px 0 0}
+/* 下の箱の見出しにも金の四角を付ける */
+main.home>.lower h2::before{content:"";display:inline-block;width:10px;height:10px;background:#c9a227;margin-right:10px;vertical-align:2px;flex:none}
+main.home>.lower h2{display:block}
+.table-dots .tdot{margin-top:0;margin-bottom:0;vertical-align:top}
+.table-dots{line-height:0}
