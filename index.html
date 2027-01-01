@@ -215,10 +215,12 @@
       var page=el('div','latest-page');
       items.forEach(function(a){
         var post=el('article','post');
+        var dateLine=el('p','post-date',a.date);
+        dateLine.style.cssText='margin:0 0 4px;font-size:17px;font-weight:900;color:#c9a227;letter-spacing:.04em';
+        post.appendChild(dateLine);
         post.appendChild(ext(el('a',null,a.title),a.url));
         var meta=el('p','meta');
         meta.appendChild(el('span','tag'+(a.tagClass&&a.tagClass!=='normal'?' '+a.tagClass:''),a.tag));
-        meta.appendChild(document.createTextNode(a.date));
         meta.appendChild(el('span','dest-label',a.destination));
         post.appendChild(meta);page.appendChild(post);
       });
