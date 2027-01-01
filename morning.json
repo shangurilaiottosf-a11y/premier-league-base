@@ -1,5 +1,47 @@
 [
  {
+  "date": "2027-01-02",
+  "title": "ローン組が動く移籍市場初日、ファルケは2029年まで",
+  "subtitle": "移籍市場初日は確定より交渉――ガルナチョとエリオット、ローン組の行き先が動き出した",
+  "stories": [
+   {
+    "category": "移籍",
+    "headline": "ガルナチョ、ローマと交渉段階へ",
+    "summary": "ヴィラのローンは次の行き先が決まれば打ち切り可と報道",
+    "body": "<p>今日の3行：①移籍市場初日は確定より交渉が中心で、ローン組の行き先が動き出した。②リーズのファルケ監督は2029年夏までの新契約にサインした。③ファン・ダイクは膝の負傷からの復帰を急いでいない。</p><p>チェルシーからアストン・ヴィラへローン中のアレハンドロ・ガルナチョについて、ローマが獲得交渉に入ったと報じられた。ローンか完全移籍かは未定で、クラブ間合意の公式発表はない。ヴィラでは公式戦7試合出場、リーグ戦の出場は34分にとどまっている。</p>",
+    "sources": "<a href=\"https://talksport.com/football/4796679/alejandro-garnacho-talks-roma-champions-league-aston-villa-chelsea/\" target=\"_blank\" rel=\"noopener\">talkSPORT</a>"
+   },
+   {
+    "category": "移籍",
+    "headline": "ハーヴィー・エリオット、ハル・シティが関心",
+    "summary": "バレンシアのローン打ち切りが前提、報道には食い違いも",
+    "body": "<p>リヴァプールからバレンシアへローン中のハーヴィー・エリオットに、ハル・シティが関心を示していると報じられた。実現には現在のローン打ち切りが必要で、その協議状況については報道が食い違っている。バレンシアではリーグ戦先発なし、出場167分。合意には至っていない。</p>",
+    "sources": "<a href=\"https://talksport.com/football/4796386/harvey-elliott-hull-transfer-rumours-next-club-valencia/\" target=\"_blank\" rel=\"noopener\">talkSPORT</a>"
+   },
+   {
+    "category": "監督",
+    "headline": "リーズ、ファルケ監督と2029年夏まで新契約",
+    "summary": "クラブ公式発表、アシスタント3人も同期間延長",
+    "body": "<p>リーズ・ユナイテッドは、ダニエル・ファルケ監督が2029年夏までの新契約にサインしたと公式発表した。アシスタント3人も同期間の延長に合意した。旧契約は今季末までで、発表時点でリーズはリーグ5位だった。</p>",
+    "sources": "<a href=\"https://www.leedsunited.com/en/news/daniel-farke-signs-new-contract-with-leeds-united\" target=\"_blank\" rel=\"noopener\">リーズ・ユナイテッド公式</a>"
+   },
+   {
+    "category": "移籍",
+    "headline": "イプスウィッチ、デイヴィスへの2000万ポンド超オファーを拒否と報道",
+    "summary": "フォレストの条件提示を拒否、金額は報道ベース",
+    "body": "<p>ノッティンガム・フォレストがイプスウィッチ・タウンの左サイドバック、レイフ・デイヴィスへ2000万ポンド＋ボーナスのオファーを出したが、イプスウィッチが拒否したと報じられた。イプスウィッチはシーズン途中の売却意思がないとされる。金額は報道ベースで、公式発表はない。</p>",
+    "sources": "<a href=\"https://talksport.com/football/4796548/ipswich-reject-leif-davis-bid-nottingham-forest/\" target=\"_blank\" rel=\"noopener\">talkSPORT</a>"
+   },
+   {
+    "category": "負傷",
+    "headline": "ファン・ダイク、復帰を急がず",
+    "summary": "膝の負傷で6試合欠場中、次戦も困難と監督",
+    "body": "<p>リヴァプールのフィルジル・ファン・ダイクは膝の負傷で直近6試合を欠場しており、イラオラ監督は復帰を急いでいないと述べた。チーム練習にはまだ合流しておらず、コヴェントリー戦の出場は難しいとされる。復帰時期は未定。</p><p>数字は未検証、移籍金は報道ベースです。移籍は確定／交渉／関心の段階を分けて記しています。</p>",
+    "sources": "<a href=\"https://www.TSN.ca/soccer/article/liverpool-takes-a-cautious-approach-with-van-dijks-knee-injury-return/\" target=\"_blank\" rel=\"noopener\">AP通信</a>"
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "title": "冬の移籍市場が開幕、ダウマンは17歳でプロ契約",
   "subtitle": "1月移籍期間がこの日開幕――確定済みは「効力発生」2件、残りは関心・交渉段階",
