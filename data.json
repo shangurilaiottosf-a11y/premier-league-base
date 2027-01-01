@@ -1,514 +1,522 @@
 {
-  "updated": "2027年01月01日18時55分更新｜第18節終了時点",
-  "featured": {
-    "label": "第18節",
-    "title": "アーセナルはフラムに2-1で勝利、首位の差は6点に。シティはエヴァートンと0-0",
-    "url": "https://premier-genzaichi.blogspot.com/"
+ "updated": "2027年01月01日18時55分更新｜第18節終了時点",
+ "featured": {
+  "label": "第18節",
+  "title": "アーセナルはフラムに2-1で勝利、首位の差は6点に。シティはエヴァートンと0-0",
+  "url": "https://premier-genzaichi.blogspot.com/"
+ },
+ "resultsTitle": "第18節の結果",
+ "results": [
+  {
+   "date": "12月30日",
+   "home": "HUL",
+   "score": "0-5",
+   "away": "LEE"
   },
-  "resultsTitle": "第18節の結果",
-  "results": [
-    {
-      "date": "12月30日",
-      "home": "HUL",
-      "score": "0-5",
-      "away": "LEE"
-    },
-    {
-      "date": "12月30日",
-      "home": "TOT",
-      "score": "1-1",
-      "away": "BHA"
-    },
-    {
-      "date": "12月30日",
-      "home": "EVE",
-      "score": "0-0",
-      "away": "MCI"
-    },
-    {
-      "date": "12月31日",
-      "home": "COV",
-      "score": "1-3",
-      "away": "BRE"
-    },
-    {
-      "date": "12月31日",
-      "home": "CRY",
-      "score": "0-2",
-      "away": "BOU"
-    },
-    {
-      "date": "12月31日",
-      "home": "FUL",
-      "score": "1-2",
-      "away": "ARS"
-    },
-    {
-      "date": "12月31日",
-      "home": "MUN",
-      "score": "2-0",
-      "away": "SUN"
-    },
-    {
-      "date": "12月31日",
-      "home": "NEW",
-      "score": "2-2",
-      "away": "NFO"
-    },
-    {
-      "date": "12月31日",
-      "home": "AVL",
-      "score": "2-5",
-      "away": "LIV"
-    },
-    {
-      "date": "12月31日",
-      "home": "IPS",
-      "score": "0-4",
-      "away": "CHE"
-    }
-  ],
-  "latestArticles": [
-    {
-      "title": "[プレミア朝刊] 冬の移籍市場が開幕、ダウマンは17歳でプロ契約",
-      "tag": "プレミア朝刊",
-      "tagClass": "gold",
-      "date": "1月1日",
-      "url": "morning.html?date=2027-01-01",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[プレミア朝刊] チェルシー、選手のFPL参加を禁止へ",
-      "tag": "プレミア朝刊",
-      "tagClass": "gold",
-      "date": "12月31日",
-      "url": "morning.html?date=2026-12-31",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[プレミア朝刊] ドンナルンマ、ついにベンチへ",
-      "tag": "プレミア朝刊",
-      "tagClass": "gold",
-      "date": "12月30日",
-      "url": "morning.html?date=2026-12-30",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[記録] ブルーノ、2026年アシスト19で確定。エジルに1つ届かず",
-      "tag": "記録",
-      "tagClass": "gold",
-      "date": "1月1日",
-      "url": "records.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[日本人選手] 鎌田・鈴木・坂元がフル出場、三笘ら欠場",
-      "tag": "日本人選手",
-      "tagClass": "green",
-      "date": "1月1日",
-      "url": "japanese.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[週プレまとめ] アーセナル41点、2位シティとの差は6点",
-      "tag": "週プレまとめ",
-      "tagClass": "normal",
-      "date": "1月1日",
-      "url": "table.html",
-      "destination": "このサイト内"
-    },
-    {
-      "title": "[スタッツ解説] xGで勝ってたのに負けた、はどこまで言えるのか",
-      "tag": "スタッツ解説",
-      "tagClass": "normal",
-      "date": "12月26日",
-      "url": "https://www.youtube.com/watch?v=bjRX71N6yqg",
-      "destination": "YouTubeへ"
-    },
-    {
-      "title": "[アーセナル] 首位41点、次は1月3日00:00イプスウィッチ戦",
-      "tag": "アーセナル",
-      "tagClass": "red",
-      "date": "1月1日",
-      "url": "arsenal.html",
-      "destination": "このサイト内"
-    }
-  ],
-  "table": [
-    {
-      "position": 1,
-      "club": "アーセナル",
-      "played": 18,
-      "won": 12,
-      "drawn": 5,
-      "lost": 1,
-      "goalDifference": "+15",
-      "points": 41
-    },
-    {
-      "position": 2,
-      "club": "マンチェスター・シティ",
-      "played": 18,
-      "won": 10,
-      "drawn": 5,
-      "lost": 3,
-      "goalDifference": "+12",
-      "points": 35
-    },
-    {
-      "position": 3,
-      "club": "ブライトン",
-      "played": 18,
-      "won": 10,
-      "drawn": 4,
-      "lost": 4,
-      "goalDifference": "+25",
-      "points": 34
-    },
-    {
-      "position": 4,
-      "club": "リヴァプール",
-      "played": 18,
-      "won": 9,
-      "drawn": 6,
-      "lost": 3,
-      "goalDifference": "+10",
-      "points": 33
-    },
-    {
-      "position": 5,
-      "club": "リーズ・ユナイテッド",
-      "played": 18,
-      "won": 8,
-      "drawn": 6,
-      "lost": 4,
-      "goalDifference": "+13",
-      "points": 30
-    },
-    {
-      "position": 6,
-      "club": "ブレントフォード",
-      "played": 18,
-      "won": 7,
-      "drawn": 8,
-      "lost": 3,
-      "goalDifference": "+14",
-      "points": 29
-    },
-    {
-      "position": 7,
-      "club": "チェルシー",
-      "played": 18,
-      "won": 9,
-      "drawn": 2,
-      "lost": 7,
-      "goalDifference": "+7",
-      "points": 29
-    },
-    {
-      "position": 8,
-      "club": "アストン・ヴィラ",
-      "played": 18,
-      "won": 7,
-      "drawn": 7,
-      "lost": 4,
-      "goalDifference": "+5",
-      "points": 28
-    },
-    {
-      "position": 9,
-      "club": "ニューカッスル",
-      "played": 18,
-      "won": 7,
-      "drawn": 5,
-      "lost": 6,
-      "goalDifference": "+3",
-      "points": 26
-    },
-    {
-      "position": 10,
-      "club": "ボーンマス",
-      "played": 18,
-      "won": 7,
-      "drawn": 5,
-      "lost": 6,
-      "goalDifference": "+1",
-      "points": 26
-    },
-    {
-      "position": 11,
-      "club": "ハル・シティ",
-      "played": 18,
-      "won": 6,
-      "drawn": 7,
-      "lost": 5,
-      "goalDifference": "+1",
-      "points": 25
-    },
-    {
-      "position": 12,
-      "club": "トッテナム",
-      "played": 18,
-      "won": 6,
-      "drawn": 6,
-      "lost": 6,
-      "goalDifference": "+1",
-      "points": 24
-    },
-    {
-      "position": 13,
-      "club": "ノッティンガム・フォレスト",
-      "played": 18,
-      "won": 4,
-      "drawn": 7,
-      "lost": 7,
-      "goalDifference": "-6",
-      "points": 19
-    },
-    {
-      "position": 14,
-      "club": "エヴァートン",
-      "played": 18,
-      "won": 4,
-      "drawn": 7,
-      "lost": 7,
-      "goalDifference": "-7",
-      "points": 19
-    },
-    {
-      "position": 15,
-      "club": "マンチェスター・ユナイテッド",
-      "played": 18,
-      "won": 4,
-      "drawn": 5,
-      "lost": 9,
-      "goalDifference": "-10",
-      "points": 17
-    },
-    {
-      "position": 16,
-      "club": "サンダーランド",
-      "played": 18,
-      "won": 4,
-      "drawn": 5,
-      "lost": 9,
-      "goalDifference": "-11",
-      "points": 17
-    },
-    {
-      "position": 17,
-      "club": "コヴェントリー・シティ",
-      "played": 18,
-      "won": 5,
-      "drawn": 1,
-      "lost": 12,
-      "goalDifference": "-21",
-      "points": 16
-    },
-    {
-      "position": 18,
-      "club": "フラム",
-      "played": 18,
-      "won": 2,
-      "drawn": 7,
-      "lost": 9,
-      "goalDifference": "-13",
-      "points": 13
-    },
-    {
-      "position": 19,
-      "club": "クリスタル・パレス",
-      "played": 18,
-      "won": 3,
-      "drawn": 4,
-      "lost": 11,
-      "goalDifference": "-18",
-      "points": 13
-    },
-    {
-      "position": 20,
-      "club": "イプスウィッチ・タウン",
-      "played": 18,
-      "won": 3,
-      "drawn": 4,
-      "lost": 11,
-      "goalDifference": "-21",
-      "points": 13
-    }
-  ],
-  "nextFixtures": {
-    "title": "次節｜第19節 ›",
-    "days": [
-      {
-        "date": "1月2日（土）",
-        "matches": [
-          {
-            "time": "05:00",
-            "match": "リーズ・ユナイテッド 対 エヴァートン",
-            "highlight": false
-          },
-          {
-            "time": "21:30",
-            "match": "ブライトン 対 マンチェスター・ユナイテッド",
-            "highlight": false
-          }
-        ]
-      },
-      {
-        "date": "1月3日（日）",
-        "matches": [
-          {
-            "time": "00:00",
-            "match": "アーセナル 対 イプスウィッチ・タウン",
-            "highlight": true
-          },
-          {
-            "time": "00:00",
-            "match": "ブレントフォード 対 クリスタル・パレス",
-            "highlight": false
-          },
-          {
-            "time": "00:00",
-            "match": "リヴァプール 対 コヴェントリー・シティ",
-            "highlight": false
-          },
-          {
-            "time": "00:00",
-            "match": "ノッティンガム・フォレスト 対 フラム",
-            "highlight": false
-          },
-          {
-            "time": "00:00",
-            "match": "サンダーランド 対 ハル・シティ",
-            "highlight": false
-          },
-          {
-            "time": "02:30",
-            "match": "ボーンマス 対 アストン・ヴィラ",
-            "highlight": false
-          },
-          {
-            "time": "23:00",
-            "match": "チェルシー 対 ニューカッスル",
-            "highlight": false
-          }
-        ]
-      },
-      {
-        "date": "1月4日（月）",
-        "matches": [
-          {
-            "time": "01:30",
-            "match": "マンチェスター・シティ 対 トッテナム",
-            "highlight": false
-          }
-        ]
-      }
-    ]
+  {
+   "date": "12月30日",
+   "home": "TOT",
+   "score": "1-1",
+   "away": "BHA"
   },
-  "records": {
-    "title": "記録に近い",
-    "items": [
-      {
-        "text": "ブルーノ・フェルナンデス：2026年のリーグ戦アシスト19で確定。エジル（2015年・20）に1つ届かず",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "アンドリュー・ロバートソン：リーグ通算アシスト64で守備選手最多に並ぶ。あと1つで単独記録",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      }
-    ]
+  {
+   "date": "12月30日",
+   "home": "EVE",
+   "score": "0-0",
+   "away": "MCI"
   },
-  "suspensions": {
-    "title": "出場停止｜第19節（未確認）",
-    "items": [
-      {
-        "text": "フランク・オニェカ（コヴェントリー・シティ）退場・未確認",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "ダン・バーン（ニューカッスル）退場・第20節も停止見込み・未確認",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "タイロン・ミングス（アストン・ヴィラ）退場・第20節も停止見込み・未確認",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "鎌田大地（クリスタル・パレス）累積5枚見込み・未確認",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "ライアン・クリスティー（ボーンマス）累積5枚見込み・未確認",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "アンドレイ・サントス（マンチェスター・ユナイテッド）累積5枚見込み・未確認",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "公式一覧更新版で未確認。詳しくは",
-        "linkText": "出場停止ページ",
-        "url": "suspensions.html",
-        "suffix": "へ"
-      }
-    ]
+  {
+   "date": "12月31日",
+   "home": "COV",
+   "score": "1-3",
+   "away": "BRE"
   },
-  "japanesePlayers": {
-    "title": "日本人選手｜第18節",
-    "items": [
-      {
-        "text": "鎌田大地：先発フル出場、イエロー1枚",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "鈴木彩艶：先発フル出場",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "坂元達裕：先発フル出場",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "田中碧：先発、61分まで",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "前田大然：先発、56分まで",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      },
-      {
-        "text": "三笘薫・守田英正・遠藤航・冨安健洋：欠場",
-        "linkText": "",
-        "url": "",
-        "suffix": ""
-      }
-    ]
+  {
+   "date": "12月31日",
+   "home": "CRY",
+   "score": "0-2",
+   "away": "BOU"
+  },
+  {
+   "date": "12月31日",
+   "home": "FUL",
+   "score": "1-2",
+   "away": "ARS"
+  },
+  {
+   "date": "12月31日",
+   "home": "MUN",
+   "score": "2-0",
+   "away": "SUN"
+  },
+  {
+   "date": "12月31日",
+   "home": "NEW",
+   "score": "2-2",
+   "away": "NFO"
+  },
+  {
+   "date": "12月31日",
+   "home": "AVL",
+   "score": "2-5",
+   "away": "LIV"
+  },
+  {
+   "date": "12月31日",
+   "home": "IPS",
+   "score": "0-4",
+   "away": "CHE"
   }
+ ],
+ "latestArticles": [
+  {
+   "title": "[プレミア朝刊] ローン組が動く移籍市場初日、ファルケは2029年まで",
+   "tag": "プレミア朝刊",
+   "tagClass": "gold",
+   "date": "1月2日",
+   "url": "morning.html?date=2027-01-02",
+   "destination": "このサイト内"
+  },
+  {
+   "title": "[プレミア朝刊] 冬の移籍市場が開幕、ダウマンは17歳でプロ契約",
+   "tag": "プレミア朝刊",
+   "tagClass": "gold",
+   "date": "1月1日",
+   "url": "morning.html?date=2027-01-01",
+   "destination": "このサイト内"
+  },
+  {
+   "title": "[プレミア朝刊] チェルシー、選手のFPL参加を禁止へ",
+   "tag": "プレミア朝刊",
+   "tagClass": "gold",
+   "date": "12月31日",
+   "url": "morning.html?date=2026-12-31",
+   "destination": "このサイト内"
+  },
+  {
+   "title": "[プレミア朝刊] ドンナルンマ、ついにベンチへ",
+   "tag": "プレミア朝刊",
+   "tagClass": "gold",
+   "date": "12月30日",
+   "url": "morning.html?date=2026-12-30",
+   "destination": "このサイト内"
+  },
+  {
+   "title": "[記録] ブルーノ、2026年アシスト19で確定。エジルに1つ届かず",
+   "tag": "記録",
+   "tagClass": "gold",
+   "date": "1月1日",
+   "url": "records.html",
+   "destination": "このサイト内"
+  },
+  {
+   "title": "[日本人選手] 鎌田・鈴木・坂元がフル出場、三笘ら欠場",
+   "tag": "日本人選手",
+   "tagClass": "green",
+   "date": "1月1日",
+   "url": "japanese.html",
+   "destination": "このサイト内"
+  },
+  {
+   "title": "[週プレまとめ] アーセナル41点、2位シティとの差は6点",
+   "tag": "週プレまとめ",
+   "tagClass": "normal",
+   "date": "1月1日",
+   "url": "table.html",
+   "destination": "このサイト内"
+  },
+  {
+   "title": "[スタッツ解説] xGで勝ってたのに負けた、はどこまで言えるのか",
+   "tag": "スタッツ解説",
+   "tagClass": "normal",
+   "date": "12月26日",
+   "url": "https://www.youtube.com/watch?v=bjRX71N6yqg",
+   "destination": "YouTubeへ"
+  },
+  {
+   "title": "[アーセナル] 首位41点、次は1月3日00:00イプスウィッチ戦",
+   "tag": "アーセナル",
+   "tagClass": "red",
+   "date": "1月1日",
+   "url": "arsenal.html",
+   "destination": "このサイト内"
+  }
+ ],
+ "table": [
+  {
+   "position": 1,
+   "club": "アーセナル",
+   "played": 18,
+   "won": 12,
+   "drawn": 5,
+   "lost": 1,
+   "goalDifference": "+15",
+   "points": 41
+  },
+  {
+   "position": 2,
+   "club": "マンチェスター・シティ",
+   "played": 18,
+   "won": 10,
+   "drawn": 5,
+   "lost": 3,
+   "goalDifference": "+12",
+   "points": 35
+  },
+  {
+   "position": 3,
+   "club": "ブライトン",
+   "played": 18,
+   "won": 10,
+   "drawn": 4,
+   "lost": 4,
+   "goalDifference": "+25",
+   "points": 34
+  },
+  {
+   "position": 4,
+   "club": "リヴァプール",
+   "played": 18,
+   "won": 9,
+   "drawn": 6,
+   "lost": 3,
+   "goalDifference": "+10",
+   "points": 33
+  },
+  {
+   "position": 5,
+   "club": "リーズ・ユナイテッド",
+   "played": 18,
+   "won": 8,
+   "drawn": 6,
+   "lost": 4,
+   "goalDifference": "+13",
+   "points": 30
+  },
+  {
+   "position": 6,
+   "club": "ブレントフォード",
+   "played": 18,
+   "won": 7,
+   "drawn": 8,
+   "lost": 3,
+   "goalDifference": "+14",
+   "points": 29
+  },
+  {
+   "position": 7,
+   "club": "チェルシー",
+   "played": 18,
+   "won": 9,
+   "drawn": 2,
+   "lost": 7,
+   "goalDifference": "+7",
+   "points": 29
+  },
+  {
+   "position": 8,
+   "club": "アストン・ヴィラ",
+   "played": 18,
+   "won": 7,
+   "drawn": 7,
+   "lost": 4,
+   "goalDifference": "+5",
+   "points": 28
+  },
+  {
+   "position": 9,
+   "club": "ニューカッスル",
+   "played": 18,
+   "won": 7,
+   "drawn": 5,
+   "lost": 6,
+   "goalDifference": "+3",
+   "points": 26
+  },
+  {
+   "position": 10,
+   "club": "ボーンマス",
+   "played": 18,
+   "won": 7,
+   "drawn": 5,
+   "lost": 6,
+   "goalDifference": "+1",
+   "points": 26
+  },
+  {
+   "position": 11,
+   "club": "ハル・シティ",
+   "played": 18,
+   "won": 6,
+   "drawn": 7,
+   "lost": 5,
+   "goalDifference": "+1",
+   "points": 25
+  },
+  {
+   "position": 12,
+   "club": "トッテナム",
+   "played": 18,
+   "won": 6,
+   "drawn": 6,
+   "lost": 6,
+   "goalDifference": "+1",
+   "points": 24
+  },
+  {
+   "position": 13,
+   "club": "ノッティンガム・フォレスト",
+   "played": 18,
+   "won": 4,
+   "drawn": 7,
+   "lost": 7,
+   "goalDifference": "-6",
+   "points": 19
+  },
+  {
+   "position": 14,
+   "club": "エヴァートン",
+   "played": 18,
+   "won": 4,
+   "drawn": 7,
+   "lost": 7,
+   "goalDifference": "-7",
+   "points": 19
+  },
+  {
+   "position": 15,
+   "club": "マンチェスター・ユナイテッド",
+   "played": 18,
+   "won": 4,
+   "drawn": 5,
+   "lost": 9,
+   "goalDifference": "-10",
+   "points": 17
+  },
+  {
+   "position": 16,
+   "club": "サンダーランド",
+   "played": 18,
+   "won": 4,
+   "drawn": 5,
+   "lost": 9,
+   "goalDifference": "-11",
+   "points": 17
+  },
+  {
+   "position": 17,
+   "club": "コヴェントリー・シティ",
+   "played": 18,
+   "won": 5,
+   "drawn": 1,
+   "lost": 12,
+   "goalDifference": "-21",
+   "points": 16
+  },
+  {
+   "position": 18,
+   "club": "フラム",
+   "played": 18,
+   "won": 2,
+   "drawn": 7,
+   "lost": 9,
+   "goalDifference": "-13",
+   "points": 13
+  },
+  {
+   "position": 19,
+   "club": "クリスタル・パレス",
+   "played": 18,
+   "won": 3,
+   "drawn": 4,
+   "lost": 11,
+   "goalDifference": "-18",
+   "points": 13
+  },
+  {
+   "position": 20,
+   "club": "イプスウィッチ・タウン",
+   "played": 18,
+   "won": 3,
+   "drawn": 4,
+   "lost": 11,
+   "goalDifference": "-21",
+   "points": 13
+  }
+ ],
+ "nextFixtures": {
+  "title": "次節｜第19節 ›",
+  "days": [
+   {
+    "date": "1月2日（土）",
+    "matches": [
+     {
+      "time": "05:00",
+      "match": "リーズ・ユナイテッド 対 エヴァートン",
+      "highlight": false
+     },
+     {
+      "time": "21:30",
+      "match": "ブライトン 対 マンチェスター・ユナイテッド",
+      "highlight": false
+     }
+    ]
+   },
+   {
+    "date": "1月3日（日）",
+    "matches": [
+     {
+      "time": "00:00",
+      "match": "アーセナル 対 イプスウィッチ・タウン",
+      "highlight": true
+     },
+     {
+      "time": "00:00",
+      "match": "ブレントフォード 対 クリスタル・パレス",
+      "highlight": false
+     },
+     {
+      "time": "00:00",
+      "match": "リヴァプール 対 コヴェントリー・シティ",
+      "highlight": false
+     },
+     {
+      "time": "00:00",
+      "match": "ノッティンガム・フォレスト 対 フラム",
+      "highlight": false
+     },
+     {
+      "time": "00:00",
+      "match": "サンダーランド 対 ハル・シティ",
+      "highlight": false
+     },
+     {
+      "time": "02:30",
+      "match": "ボーンマス 対 アストン・ヴィラ",
+      "highlight": false
+     },
+     {
+      "time": "23:00",
+      "match": "チェルシー 対 ニューカッスル",
+      "highlight": false
+     }
+    ]
+   },
+   {
+    "date": "1月4日（月）",
+    "matches": [
+     {
+      "time": "01:30",
+      "match": "マンチェスター・シティ 対 トッテナム",
+      "highlight": false
+     }
+    ]
+   }
+  ]
+ },
+ "records": {
+  "title": "記録に近い",
+  "items": [
+   {
+    "text": "ブルーノ・フェルナンデス：2026年のリーグ戦アシスト19で確定。エジル（2015年・20）に1つ届かず",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "アンドリュー・ロバートソン：リーグ通算アシスト64で守備選手最多に並ぶ。あと1つで単独記録",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   }
+  ]
+ },
+ "suspensions": {
+  "title": "出場停止｜第19節（未確認）",
+  "items": [
+   {
+    "text": "フランク・オニェカ（コヴェントリー・シティ）退場・未確認",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "ダン・バーン（ニューカッスル）退場・第20節も停止見込み・未確認",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "タイロン・ミングス（アストン・ヴィラ）退場・第20節も停止見込み・未確認",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "鎌田大地（クリスタル・パレス）累積5枚見込み・未確認",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "ライアン・クリスティー（ボーンマス）累積5枚見込み・未確認",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "アンドレイ・サントス（マンチェスター・ユナイテッド）累積5枚見込み・未確認",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "公式一覧更新版で未確認。詳しくは",
+    "linkText": "出場停止ページ",
+    "url": "suspensions.html",
+    "suffix": "へ"
+   }
+  ]
+ },
+ "japanesePlayers": {
+  "title": "日本人選手｜第18節",
+  "items": [
+   {
+    "text": "鎌田大地：先発フル出場、イエロー1枚",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "鈴木彩艶：先発フル出場",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "坂元達裕：先発フル出場",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "田中碧：先発、61分まで",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "前田大然：先発、56分まで",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   },
+   {
+    "text": "三笘薫・守田英正・遠藤航・冨安健洋：欠場",
+    "linkText": "",
+    "url": "",
+    "suffix": ""
+   }
+  ]
+ }
 }
