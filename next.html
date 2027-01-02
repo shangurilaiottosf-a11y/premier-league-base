@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>次節｜Premier League Base</title>
+<title>日程｜Premier League Base</title>
 <meta name="description" content="Premier League Base。プレミアリーグの情報をあなたに。ブログ「プレミアリーグの現在地」とYouTube「ゆっくりプレミアリーグ」の入口です。非公式ファンサイト。">
-<meta property="og:title" content="次節｜Premier League Base">
+<meta property="og:title" content="日程｜Premier League Base">
 <meta property="og:description" content="プレミアリーグの情報をあなたに。ブログ「プレミアリーグの現在地」とYouTube「ゆっくりプレミアリーグ」の入口です。非公式ファンサイト。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
@@ -18,25 +18,33 @@
   <p class="site-title"><img class="logo-img" src="logo.png" alt="Premier League Base｜プレミアリーグの情報をあなたに"></p>
   <p class="under">ブログ「<a href="https://premier-genzaichi.blogspot.com/" target="_blank" rel="noopener">プレミアリーグの現在地</a>」<br>YouTube「<a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">ゆっくりプレミアリーグ</a>」</p>
 </div></header>
-<div class="wrap"><nav id="pagenav"><a href="index.html">ホーム</a><a href="table.html">順位表</a><a href="next.html" aria-current="page">次節</a><a href="stats.html">個人成績</a><a href="transfers.html">移籍</a><a href="records.html">記録</a><a href="suspensions.html">出場停止</a><a href="japanese.html">日本人選手</a><a href="articles.html">記事一覧</a><button class="search-toggle" type="button" aria-label="探す" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button></nav><div class="search-panel"><input id="site-search" type="search" placeholder="キーワードで探す（例：鎌田、記録、次節）" aria-label="サイト内検索"><ul id="search-results"></ul></div></div>
+<div class="wrap"><nav id="pagenav"><a href="index.html">ホーム</a><a href="table.html">順位表</a><a href="next.html" aria-current="page">日程</a><a href="stats.html">個人成績</a><a href="transfers.html">移籍</a><a href="records.html">記録</a><a href="suspensions.html">出場停止</a><a href="japanese.html">日本人選手</a><a href="articles.html">記事一覧</a><button class="search-toggle" type="button" aria-label="探す" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button></nav><div class="search-panel"><input id="site-search" type="search" placeholder="キーワードで探す（例：鎌田、記録、日程）" aria-label="サイト内検索"><ul id="search-results"></ul></div></div>
 <main>
 <section id="next">
-    <h2>次節｜第18節</h2>
-    <h3>12月30日（水）日本時間</h3>
-    <div class="fixture"><span>ハル・シティ 対 リーズ・ユナイテッド</span><span class="time">04:30</span></div>
-    <div class="fixture"><span>トッテナム 対 ブライトン</span><span class="time">04:30</span></div>
-    <div class="fixture"><span>エヴァートン 対 マンチェスター・シティ</span><span class="time">05:15</span></div>
-    <h3>12月31日（木）日本時間</h3>
-    <div class="fixture"><span>コヴェントリー・シティ 対 ブレントフォード</span><span class="time">04:30</span></div>
-    <div class="fixture"><span>クリスタル・パレス 対 ボーンマス</span><span class="time">04:30</span></div>
-    <div class="fixture"><span>フラム 対 アーセナル</span><span class="time">04:30</span></div>
-    <div class="fixture"><span>マンチェスター・ユナイテッド 対 サンダーランド</span><span class="time">04:30</span></div>
-    <div class="fixture"><span>ニューカッスル 対 ノッティンガム・フォレスト</span><span class="time">04:30</span></div>
-    <div class="fixture"><span>アストン・ヴィラ 対 リヴァプール</span><span class="time">05:15</span></div>
-    <div class="fixture"><span>イプスウィッチ・タウン 対 チェルシー</span><span class="time">05:15</span></div>
-    <p class="note">英国時間12月29日・30日夜の試合を日本時間に換算。複数出典で照合（2026年12月28日確認）。日程は変更される場合があります。</p>
+    <h2>日程</h2>
+    <div class="mw-buttons" role="tablist" aria-label="節を選ぶ">
+      <button type="button" data-mw="18">第18節</button>
+      <button type="button" data-mw="19" aria-selected="true">第19節</button>
+      <button type="button" data-mw="20">第20節</button>
+    </div>
+    <div id="schedule-list"></div>
+    <p class="note">日本時間で表示。日程は変更される場合があります。数字・日程は収集ファイル値で未検証です。</p>
   </section>
 </main>
+<script>
+var SCHEDULE={"18": [{"date": "12月30日（水） 日本時間", "matches": [{"label": "ハル・シティ 0-5 リーズ・ユナイテッド", "time": "終了"}, {"label": "トッテナム 1-1 ブライトン", "time": "終了"}, {"label": "エヴァートン 0-0 マンチェスター・シティ", "time": "終了"}]}, {"date": "12月31日（木） 日本時間", "matches": [{"label": "コヴェントリー・シティ 1-3 ブレントフォード", "time": "終了"}, {"label": "クリスタル・パレス 0-2 ボーンマス", "time": "終了"}, {"label": "フラム 1-2 アーセナル", "time": "終了"}, {"label": "マンチェスター・ユナイテッド 2-0 サンダーランド", "time": "終了"}, {"label": "ニューカッスル 2-2 ノッティンガム・フォレスト", "time": "終了"}, {"label": "アストン・ヴィラ 2-5 リヴァプール", "time": "終了"}, {"label": "イプスウィッチ・タウン 0-4 チェルシー", "time": "終了"}]}], "19": [{"date": "1月2日（土） 日本時間", "matches": [{"label": "リーズ・ユナイテッド 対 エヴァートン", "time": "05:00"}, {"label": "ブライトン 対 マンチェスター・ユナイテッド", "time": "21:30"}]}, {"date": "1月3日（日） 日本時間", "matches": [{"label": "アーセナル 対 イプスウィッチ・タウン", "time": "00:00"}, {"label": "ブレントフォード 対 クリスタル・パレス", "time": "00:00"}, {"label": "リヴァプール 対 コヴェントリー・シティ", "time": "00:00"}, {"label": "ノッティンガム・フォレスト 対 フラム", "time": "00:00"}, {"label": "サンダーランド 対 ハル・シティ", "time": "00:00"}, {"label": "ボーンマス 対 アストン・ヴィラ", "time": "02:30"}, {"label": "チェルシー 対 ニューカッスル", "time": "23:00"}]}, {"date": "1月4日（月） 日本時間", "matches": [{"label": "マンチェスター・シティ 対 トッテナム", "time": "01:30"}]}], "20": [{"date": "1月6日（水） 日本時間", "matches": [{"label": "アーセナル 対 ブレントフォード", "time": "04:30"}, {"label": "ブライトン 対 ボーンマス", "time": "04:30"}, {"label": "エヴァートン 対 アストン・ヴィラ", "time": "04:30"}, {"label": "ノッティンガム・フォレスト 対 ハル・シティ", "time": "04:30"}, {"label": "サンダーランド 対 リヴァプール", "time": "05:15"}]}, {"date": "1月7日（木） 日本時間", "matches": [{"label": "クリスタル・パレス 対 チェルシー", "time": "04:30"}, {"label": "フラム 対 トッテナム", "time": "04:30"}, {"label": "イプスウィッチ・タウン 対 コヴェントリー・シティ", "time": "04:30"}, {"label": "リーズ・ユナイテッド 対 マンチェスター・シティ", "time": "05:15"}]}, {"date": "1月8日（金） 日本時間", "matches": [{"label": "マンチェスター・ユナイテッド 対 ニューカッスル", "time": "05:00"}]}]};
+function showMw(mw){
+  document.querySelectorAll('.mw-buttons button').forEach(function(b){b.setAttribute('aria-selected', b.dataset.mw===mw ? 'true':'false');});
+  var html='';
+  SCHEDULE[mw].forEach(function(day){
+    html+='<h3>'+day.date+'</h3>';
+    day.matches.forEach(function(m){html+='<div class="fixture"><span>'+m.label+'</span><span class="time">'+m.time+'</span></div>';});
+  });
+  document.getElementById('schedule-list').innerHTML=html;
+}
+document.querySelectorAll('.mw-buttons button').forEach(function(b){b.addEventListener('click',function(){showMw(b.dataset.mw);});});
+showMw('19');
+</script>
 <footer>
   <p>Premier League Base｜プレミアリーグの情報をあなたに<br>
   ブログ「プレミアリーグの現在地」／YouTube「ゆっくりプレミアリーグ」</p>
@@ -48,7 +56,7 @@
   var entries=[
     ["記事一覧","articles.html","記事 一覧 過去 バックナンバー"],
     ["順位表","table.html","順位 勝ち点 降格圏 首位 ランキング 優勝争い 残留争い"],
-    ["次節｜第18節","next.html","日程 試合 時刻 フラム アーセナル キックオフ 対戦カード"],
+    ["日程","next.html","日程 試合 時刻 フラム アーセナル キックオフ 対戦カード"],
     ["記録に近い","records.html","ブルーノ ロバートソン アシスト エジル 歴代 達成間近"],
     ["出場停止｜第18節","suspensions.html","累積警告 欠場 停止 レッドカード"],
     ["日本人選手｜第17節","japanese.html","鎌田大地 鈴木彩艶 田中碧 坂元達裕 前田大然 三笘薫"],
@@ -76,3 +84,4 @@
 </script>
 </body>
 </html>
+
