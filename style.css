@@ -423,3 +423,10 @@ main.home>.lower h2::before{content:"";display:inline-block;width:10px;height:10
 main.home>.lower h2{display:block}
 .table-dots .tdot{margin-top:0;margin-bottom:0;vertical-align:top}
 .table-dots{line-height:0}
+
+/* 日程・欧州カップ圏 */
+.mw-buttons{display:flex;gap:8px;overflow-x:auto;padding:8px 0 16px}
+.mw-buttons button{flex:0 0 auto;min-height:44px;padding:8px 18px;border:1px solid #c9a227;border-radius:4px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.mw-buttons button[aria-selected="true"]{background:#0a3d2c;color:#f5f0dc;font-weight:700}
+tr.el td{border-top:3px solid #2e7d6b}
+tr.ecl td{border-bottom:3px solid #7aa5c4}
