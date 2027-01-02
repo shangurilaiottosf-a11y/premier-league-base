@@ -11,7 +11,17 @@
 <meta property="og:locale" content="ja_JP">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.png">
-<style>.form{white-space:nowrap}.form span{display:inline-block;width:1.4em;height:1.4em;line-height:1.4em;text-align:center;margin:0 1px;border-radius:3px;font-size:.85em;font-weight:700}.form-w{background:#1a7f4b;color:#fff}.form-d{background:#888;color:#fff}.form-l{background:#c0392b;color:#fff}td.gold{background:rgba(201,162,39,.35);border-radius:50%}@media(max-width:620px){.form span{width:1.15em;height:1.15em;line-height:1.15em}}.cal{width:100%;border-collapse:collapse;table-layout:fixed}.cal th,.cal td{border:1px solid var(--border,#c9c5b8);padding:6px;vertical-align:top;height:64px}.cal th{height:auto;text-align:center;background:#0a3d2c;color:#f5f0dc}.cal td{font-size:.85em}.cal .d{font-weight:700}.cal .match{background:rgba(201,162,39,.25);outline:2px solid #c9a227;outline-offset:-2px}.cal .today{outline:2px dashed #0a3d2c;outline-offset:-2px}.cal .opp{display:block;font-weight:700;margin-top:2px}.cal .time{display:block;color:var(--muted,#666)}@media(max-width:620px){.cal th,.cal td{padding:3px;height:52px;font-size:.72em}}</style></head>
+<style>.form{white-space:nowrap}.form span{display:inline-block;width:1.4em;height:1.4em;line-height:1.4em;text-align:center;margin:0 1px;border-radius:3px;font-size:.85em;font-weight:700}.form-w{background:#1a7f4b;color:#fff}.form-d{background:#888;color:#fff}.form-l{background:#c0392b;color:#fff}td.gold{background:rgba(201,162,39,.35);border-radius:50%}@media(max-width:620px){.form span{width:1.15em;height:1.15em;line-height:1.15em}}.cal{width:100%;border-collapse:collapse;table-layout:fixed}.cal th,.cal td{border:1px solid var(--border,#c9c5b8);padding:6px;vertical-align:top;height:64px}.cal th{height:auto;text-align:center;background:#0a3d2c;color:#f5f0dc}.cal td{font-size:.85em}.cal .d{font-weight:700}.cal .match{background:rgba(201,162,39,.25);outline:2px solid #c9a227;outline-offset:-2px}.cal .today{outline:2px dashed #0a3d2c;outline-offset:-2px}.cal .opp{display:block;font-weight:700;margin-top:2px}.cal .time{display:block;color:var(--muted,#666)}@media(max-width:620px){.cal th,.cal td{padding:3px;height:52px;font-size:.72em}}
+.clubnav{position:sticky;top:0;z-index:5;display:flex;gap:8px;flex-wrap:wrap;background:#0a3d2c;padding:10px;border-radius:4px;margin:12px 0}
+.clubnav a{color:#f5f0dc;text-decoration:none;font-weight:700;padding:6px 10px;border:1px solid rgba(245,240,220,.5);border-radius:4px}
+.clubnav a[aria-current]{background:#c9a227;color:#0a3d2c}
+.players{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.players ul,.clubs{list-style:none;padding:0;margin:0}
+.players li{padding:5px 0;border-bottom:1px solid var(--border,#c9c5b8)}
+.players .no{display:inline-block;min-width:2.2em;font-weight:700;color:#8a6d1a}
+.clubs{display:flex;flex-wrap:wrap;gap:8px}
+.clubs li{border:1px solid var(--border,#c9c5b8);border-radius:4px;padding:6px 10px}
+</style></head>
 <body>
 <header class="logo-header"><div class="wrap header-grid">
   <p class="updated">第18節終了時点</p>
@@ -20,7 +30,8 @@
 </div></header>
 <div class="wrap"><nav id="pagenav"><a href="index.html">ホーム</a><a href="table.html">順位表</a><a href="next.html">日程</a><a href="stats.html">個人成績</a><a href="transfers.html">移籍</a><a href="records.html">記録</a><a href="suspensions.html">出場停止</a><a href="japanese.html">日本人選手</a><a href="articles.html">記事一覧</a><button class="search-toggle" type="button" aria-label="探す" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button></nav><div class="search-panel"><input id="site-search" type="search" placeholder="キーワードで探す（例：鎌田、記録、日程）" aria-label="サイト内検索"><ul id="search-results"></ul></div></div>
 <main>
-<section class="wide"><h2>アーセナル</h2><p class="note">チームページ見本｜第18節終了時点。数字は未検証です。</p>
+<section class="wide" id="top"><p class="note"><a href="index.html">Premier League Base トップ ›</a>｜<a href="table.html">順位表から他クラブへ ›</a></p><h2>アーセナル</h2><p class="note">クラブページ｜第18節終了時点。数字は未検証です。</p>
+<nav class="clubnav" aria-label="アーセナル内メニュー"><a href="#top" aria-current="page">ホーム</a><a href="#calendar">カレンダー</a><a href="#players">選手</a><a href="#transfers">移籍</a><a href="#clubs">他クラブ</a></nav>
 <div class="grid-2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
 <div class="box"><h3>次の試合</h3><p style="font-size:1.3em;font-weight:700">アーセナル 対 イプスウィッチ・タウン</p><p>1月3日（日）00:00 日本時間｜第19節</p><p><a href="next.html">日程 ›</a></p></div>
 <div class="box"><h3>順位・調子</h3><p style="font-size:1.3em;font-weight:700">1位｜41点</p><p>18試合 12勝5分1敗｜31得点16失点｜得失点差+15</p><p class="form">直近5戦 <span class="form-d">D</span><span class="form-w">W</span><span class="form-w">W</span><span class="form-d">D</span><span class="form-w">W</span>（右端が最新）</p><p><a href="table.html">順位表 ›</a></p></div>
@@ -29,8 +40,29 @@
 <div class="box"><h3>チーム内上位</h3><ul><li>得点：カイ・ハフェルツ 7</li><li>アシスト：デクラン・ライス 6、ベン・ホワイト 5</li><li>クリーンシート：ダビド・ラヤ 7</li><li>チャンス創出：マルティン・ウーデゴール 37</li></ul><p><a href="stats.html">個人成績 ›</a></p></div>
 <div class="box"><h3>負傷者・出場停止</h3><p>第19節の出場停止一覧（未確認）にアーセナルの選手はいません。負傷者は未確認です。</p><p><a href="suspensions.html">出場停止 ›</a></p></div>
 </div>
-<div class="box" style="margin-top:16px"><h3>2027年1月のカレンダー</h3><p class="note">日本時間。金色の枠が試合日です。1月の結果はまだありません（直近は12月31日 フラム 1-2 アーセナル）。6日より後の1月の試合は収集ファイルに未収録のため未確認です。</p><table class="cal" aria-label="アーセナル 2027年1月カレンダー"><thead><tr><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td><span class="d">1</span></td><td class="today"><span class="d">2</span><span class="time">今日</span></td><td class="match"><span class="d">3</span><span class="opp">イプスウィッチ・タウン</span><span class="time">00:00｜第19節・ホーム</span></td></tr><tr><td><span class="d">4</span></td><td><span class="d">5</span></td><td class="match"><span class="d">6</span><span class="opp">ブレントフォード</span><span class="time">04:30｜第20節・ホーム</span></td><td><span class="d">7</span></td><td><span class="d">8</span></td><td><span class="d">9</span></td><td><span class="d">10</span></td></tr><tr><td><span class="d">11</span></td><td><span class="d">12</span></td><td><span class="d">13</span></td><td><span class="d">14</span></td><td><span class="d">15</span></td><td><span class="d">16</span></td><td><span class="d">17</span></td></tr><tr><td><span class="d">18</span></td><td><span class="d">19</span></td><td><span class="d">20</span></td><td><span class="d">21</span></td><td><span class="d">22</span></td><td><span class="d">23</span></td><td><span class="d">24</span></td></tr><tr><td><span class="d">25</span></td><td><span class="d">26</span></td><td><span class="d">27</span></td><td><span class="d">28</span></td><td><span class="d">29</span></td><td><span class="d">30</span></td><td><span class="d">31</span></td></tr></tbody></table><p><a href="next.html">日程 ›</a></p></div>
-<p class="note">出典：順位表・日程・個人成績ページの収集ファイル値。数字は未検証です。</p>
+<div class="box" id="calendar" style="margin-top:16px"><h3>2027年1月のカレンダー</h3><p class="note">日本時間。金色の枠が試合日です。1月の結果はまだありません（直近は12月31日 フラム 1-2 アーセナル）。6日より後の1月の試合は収集ファイルに未収録のため未確認です。</p><table class="cal" aria-label="アーセナル 2027年1月カレンダー"><thead><tr><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td><span class="d">1</span></td><td class="today"><span class="d">2</span><span class="time">今日</span></td><td class="match"><span class="d">3</span><span class="opp">イプスウィッチ・タウン</span><span class="time">00:00｜第19節・ホーム</span></td></tr><tr><td><span class="d">4</span></td><td><span class="d">5</span></td><td class="match"><span class="d">6</span><span class="opp">ブレントフォード</span><span class="time">04:30｜第20節・ホーム</span></td><td><span class="d">7</span></td><td><span class="d">8</span></td><td><span class="d">9</span></td><td><span class="d">10</span></td></tr><tr><td><span class="d">11</span></td><td><span class="d">12</span></td><td><span class="d">13</span></td><td><span class="d">14</span></td><td><span class="d">15</span></td><td><span class="d">16</span></td><td><span class="d">17</span></td></tr><tr><td><span class="d">18</span></td><td><span class="d">19</span></td><td><span class="d">20</span></td><td><span class="d">21</span></td><td><span class="d">22</span></td><td><span class="d">23</span></td><td><span class="d">24</span></td></tr><tr><td><span class="d">25</span></td><td><span class="d">26</span></td><td><span class="d">27</span></td><td><span class="d">28</span></td><td><span class="d">29</span></td><td><span class="d">30</span></td><td><span class="d">31</span></td></tr></tbody></table><p><a href="next.html">日程 ›</a></p></div>
+<div class="box" id="players" style="margin-top:16px"><h3>選手一覧</h3>
+<p class="note">2027年1月2日時点。プレミアリーグ公式のクラブ選手一覧（U21選手を含む）をもとにした登録選手33人です。背番号・ポジションは出典に準拠し、数字は未検証です。</p>
+<div class="players">
+<div><h4>GK（4人）</h4><ul>
+<li><span class="no">1</span>ダビド・ラヤ</li><li><span class="no">13</span>ケパ・アリサバラガ</li><li><span class="no">30</span>イラン・メリエ</li><li><span class="no">55</span>ジャック・ポーター</li></ul></div>
+<div><h4>DF（12人）</h4><ul>
+<li><span class="no">2</span>ウィリアム・サリバ</li><li><span class="no">3</span>クリスティアン・モスケラ</li><li><span class="no">4</span>ベン・ホワイト</li><li><span class="no">5</span>ピエロ・インカピエ</li><li><span class="no">6</span>ガブリエウ・マガリャンイス</li><li><span class="no">12</span>ユリエン・ティンバー</li><li><span class="no">15</span>エズリ・コンサ</li><li><span class="no">33</span>リッカルド・カラフィオーリ</li><li><span class="no">49</span>マイルズ・ルイス＝スケリー</li><li><span class="no">60</span>マルセル・ワシントン</li><li><span class="no">89</span>マルリ・サーモン</li><li><span class="no">—</span>ジョシュ・オグナイク</li></ul></div>
+<div><h4>MF（9人）</h4><ul>
+<li><span class="no">8</span>マルティン・ウーデゴール</li><li><span class="no">10</span>エベレチ・エゼ</li><li><span class="no">23</span>ミケル・メリーノ</li><li><span class="no">36</span>マルティン・ズビメンディ</li><li><span class="no">39</span>ブルーノ・ギマランイス</li><li><span class="no">41</span>デクラン・ライス</li><li><span class="no">44</span>イフェ・イブラヒム</li><li><span class="no">45</span>テオ・ジュリエン</li><li><span class="no">74</span>マーリク・ハシ</li></ul></div>
+<div><h4>FW（8人）</h4><ul>
+<li><span class="no">7</span>ブカヨ・サカ</li><li><span class="no">14</span>ヴィクトル・ギェケレシュ</li><li><span class="no">17</span>クリストス・ツォリス</li><li><span class="no">20</span>ノニ・マドゥエケ</li><li><span class="no">29</span>カイ・ハフェルツ</li><li><span class="no">43</span>アンドレ・ハリマン＝アヌース</li><li><span class="no">53</span>ケーダク・オニール</li><li><span class="no">56</span>マックス・ダウマン</li></ul></div>
+</div>
+<p class="note">出典：<a href="https://www.footballchannel.jp/2027/01/02/post997500/" target="_blank" rel="noopener">フットボールチャンネル</a>（2027年1月2日時点）</p></div>
+<div class="box" id="transfers" style="margin-top:16px"><h3>移籍</h3>
+<p>冬の移籍市場は開いています。アーセナルの冬の新規加入・退団は、2027年1月2日時点で公式発表を確認できていません（フットボールチャンネル）。</p>
+<p>このサイトではクラブ公式発表で確定した移籍だけを載せ、報道や噂は載せません。</p>
+<p><a href="transfers.html">移籍ページへ ›</a></p></div>
+<div class="box" id="clubs" style="margin-top:16px"><h3>他クラブ・トップへ戻る</h3>
+<p class="note">他クラブのページは準備中です。順位表から各クラブの順位を確認できます。</p>
+<ul class="clubs"><li>マンチェスター・シティ</li><li>ブライトン</li><li>リヴァプール</li><li>リーズ・ユナイテッド</li><li>ブレントフォード</li><li>チェルシー</li><li>アストン・ヴィラ</li><li>ニューカッスル</li><li>ボーンマス</li><li>ハル・シティ</li><li>トッテナム</li><li>ノッティンガム・フォレスト</li><li>エヴァートン</li><li>マンチェスター・ユナイテッド</li><li>サンダーランド</li><li>コヴェントリー・シティ</li><li>フラム</li><li>クリスタル・パレス</li><li>イプスウィッチ・タウン</li></ul>
+<p><a href="table.html">順位表 ›</a>｜<a href="index.html">Premier League Base トップ ›</a></p></div>
+<p class="note">出典：順位表・日程・個人成績ページの収集ファイル値、選手一覧はフットボールチャンネル（2027年1月2日時点）。数字は未検証です。</p>
 </section></main>
 <footer>
   <p>Premier League Base｜プレミアリーグの情報をあなたに<br>
@@ -49,7 +81,7 @@
     ["日本人選手｜第17節","japanese.html","鎌田大地 鈴木彩艶 田中碧 坂元達裕 前田大然 三笘薫"],
     ["個人成績","stats.html","得点 アシスト 得点王 アシスト王 ランキング ゴール"],
     ["移籍","transfers.html","移籍 補強 新加入 退団 放出 確定 公式発表"],
-    ["アーセナル","arsenal.html","首位 勝ち点 フラム"],
+    ["アーセナル","team.html?team=arsenal","首位 勝ち点 フラム 選手 カレンダー 移籍 サカ ライス"],
     ["ブログ「プレミアリーグの現在地」","https://premier-genzaichi.blogspot.com/","ブログ 記事"],
     ["YouTube「ゆっくりプレミアリーグ」","https://www.youtube.com/@yukkuri_premier","動画 ゆっくり"],
     ["xGで勝ってたのに負けた、はどこまで言えるのか","https://www.youtube.com/watch?v=bjRX71N6yqg","xG スタッツ 動画"]
@@ -71,3 +103,4 @@
 </script>
 </body>
 </html>
+
