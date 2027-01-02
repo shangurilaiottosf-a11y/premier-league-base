@@ -435,3 +435,9 @@ tr.el td:first-child{box-shadow:inset 5px 0 0 #e67e22}
 tr.ecl td:first-child{box-shadow:inset 5px 0 0 #3a7bd5}
 tr.el td{background:color-mix(in srgb,#e67e22 8%,transparent)}
 tr.ecl td{background:color-mix(in srgb,#3a7bd5 8%,transparent)}
+
+/* 別ブランチ改善: メニュー固定・手動カルーセル */
+#pagenav{position:sticky;top:0;z-index:50;background:var(--surface);box-shadow:0 1px 0 var(--border)}
+.dots button{cursor:pointer}
+#latest-prev,#latest-next,#table-prev,#table-next{width:36px;height:36px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:50%;font-size:16px;vertical-align:middle;margin:0 6px}
+#results-strip{overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
