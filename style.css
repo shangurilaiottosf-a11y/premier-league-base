@@ -430,3 +430,8 @@ main.home>.lower h2{display:block}
 .mw-buttons button[aria-selected="true"]{background:#0a3d2c;color:#f5f0dc;font-weight:700}
 tr.el td{border-top:3px solid #2e7d6b}
 tr.ecl td{border-bottom:3px solid #7aa5c4}
+
+tr.el td:first-child{box-shadow:inset 5px 0 0 #e67e22}
+tr.ecl td:first-child{box-shadow:inset 5px 0 0 #3a7bd5}
+tr.el td{background:color-mix(in srgb,#e67e22 8%,transparent)}
+tr.ecl td{background:color-mix(in srgb,#3a7bd5 8%,transparent)}
