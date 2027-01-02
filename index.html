@@ -36,14 +36,14 @@
   <section class="box latest">
     <h2><span class="mark"></span>最新記事</h2>
     <div id="latest-pages"></div>
-    <p class="dots" id="latest-dots"></p>
+    <p class="dots"><button type="button" id="latest-prev" aria-label="前の最新記事へ">←</button><span id="latest-dots"></span><button type="button" id="latest-next" aria-label="次の最新記事へ">→</button></p>
     <p class="note"><a href="articles.html">記事一覧へ</a></p>
   </section>
 
   <section class="box table-summary">
     <h2><span class="mark"></span><a href="table.html">順位表 <span class="go">›</span></a></h2>
     <div class="table-viewport"><div class="table-track" id="table-track"></div></div>
-    <div class="dots table-dots" id="table-dots"></div>
+    <div class="dots table-dots"><button type="button" id="table-prev" aria-label="上位の順位表へ">←</button><span id="table-dots"></span><button type="button" id="table-next" aria-label="下位の順位表へ">→</button></div>
   </section>
 
   <section class="box wide lower">
@@ -130,11 +130,12 @@
   function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
   function ext(a,url){a.href=url;if(/^https?:\/\//.test(url)){a.target='_blank';a.rel='noopener';}return a;}
   function chunk(arr,n){var out=[];for(var i=0;i<arr.length;i+=n)out.push(arr.slice(i,i+n));return out;}
-  function carousel(track,pages,dots,box){
+  function carousel(track,pages,dots,box,prev,next){
     var cur=0;if(!track||!pages.length)return;
+    if(prev)prev.addEventListener('click',function(){show(cur-1);});
+    if(next)next.addEventListener('click',function(){show(cur+1);});
     function show(n){cur=(n+pages.length)%pages.length;track.style.transform='translateX(-'+(cur*100)+'%)';dots.forEach(function(d,i){d.classList.toggle('active',i===cur);});}
     dots.forEach(function(d){d.addEventListener('click',function(){show(Number(d.dataset.page));});});
-    if(pages.length>1)setInterval(function(){show(cur+1);},6000);
     var x0=null,mx=null,lock=false;
     if(box){
       box.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
@@ -203,11 +204,6 @@
     var saved=false;try{saved=localStorage.getItem('plb-hide-results')==='1';}catch(e){}
     apply(saved);
     btn.addEventListener('click',function(){apply(!section.classList.contains('spoiler-hidden'));});
-    strip.innerHTML+=strip.innerHTML;
-    var pause=false;
-    strip.addEventListener('mouseenter',function(){pause=true;});
-    strip.addEventListener('mouseleave',function(){pause=false;});
-    (function flow(){if(!pause&&strip.scrollWidth>0){strip.scrollLeft+=0.6;if(strip.scrollLeft>=strip.scrollWidth/2)strip.scrollLeft-=strip.scrollWidth/2;}requestAnimationFrame(flow);})();
     // latest articles: 5 per page carousel
     var latestWrap=document.getElementById('latest-pages');
     var vp=el('div','latest-viewport'),track=el('div','latest-track');vp.appendChild(track);latestWrap.appendChild(vp);
@@ -227,7 +223,7 @@
       track.appendChild(page);return page;
     });
     var latestDots=dotsInto(document.getElementById('latest-dots'),latestPages.length,'dot',function(i){return '最新記事 '+(i+1)+'ページ目';});
-    carousel(track,latestPages,latestDots,document.querySelector('.latest'));
+    carousel(track,latestPages,latestDots,document.querySelector('.latest'),document.getElementById('latest-prev'),document.getElementById('latest-next'));
     // table: 10+10 carousel
     var tableTrack=document.getElementById('table-track');
     var tablePages=chunk(d.table,10).map(function(rows){
@@ -244,7 +240,7 @@
       table.appendChild(tbody);page.appendChild(table);tableTrack.appendChild(page);return page;
     });
     var tableDots=dotsInto(document.getElementById('table-dots'),tablePages.length,'tdot',function(i){return (i*10+1)+'〜'+((i+1)*10)+'位';});
-    carousel(tableTrack,tablePages,tableDots,document.querySelector('.table-summary'));
+    carousel(tableTrack,tablePages,tableDots,document.querySelector('.table-summary'),document.getElementById('table-prev'),document.getElementById('table-next'));
     // next fixtures
     document.getElementById('next-title').textContent=d.nextFixtures.title;
     var fixtures=document.getElementById('fixture-days');
