@@ -442,3 +442,28 @@ div.wrap:has(>#pagenav){position:sticky;top:0;z-index:50;background:var(--surfac
 .dots button{cursor:pointer}
 #latest-prev,#latest-next,#table-prev,#table-next{width:36px;height:36px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:50%;font-size:16px;vertical-align:middle;margin:0 6px}
 #results-strip{overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+
+/* 日程：時刻を左にして1行、アーセナル戦は太字 */
+#next .fixture{flex-direction:row;justify-content:flex-start;align-items:baseline;gap:12px}
+#next .fixture .time{order:-1;flex:0 0 3.2em}
+#next .fixture.pick{font-weight:700}
+#next .tz{margin:0 0 4px;font-size:14px;color:var(--muted)}
+/* 順位表 */
+.table-more,#table .short{display:none}
+@media(max-width:719px){
+  .table-more{display:block;margin:0 0 10px auto;min-height:44px;padding:6px 14px;border:1px solid #c9a227;border-radius:4px;background:transparent;color:inherit;font:inherit;font-size:14px}
+  .table-scroll{overflow-x:auto}
+  #table .full,#table .ex,#table .wdl{display:none}
+  #table .short{display:inline}
+  #table th,#table td{white-space:nowrap;padding-left:5px;padding-right:5px}
+  #table td.club{font-size:13px}
+  #table.all .wdl,#table.all .ex{display:table-cell}
+  #pagenav .search-toggle{box-shadow:-18px 0 16px 2px var(--surface)}
+}
+/* ホーム：ブログと動画の入口を上に */
+main.home>.entrances{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;padding:10px 18px}
+main.home>.entrances h2{display:none}
+main.home>.entrances p{margin:0;font-size:15px}
+
+/* メニュー固定を効かせる：hiddenだと固定されないためclipにする */
+html,body{overflow-x:clip}

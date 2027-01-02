@@ -14,7 +14,7 @@
 </head>
 <body>
 <header class="logo-header"><div class="wrap header-grid">
-  <p class="updated">2026年12月29日12時16分更新｜第17節終了時点</p>
+  <p class="updated" id="updated-line"></p>
   <p class="site-title"><img class="logo-img" src="logo.png" alt="Premier League Base｜プレミアリーグの情報をあなたに"></p>
   <p class="under">ブログ「<a href="https://premier-genzaichi.blogspot.com/" target="_blank" rel="noopener">プレミアリーグの現在地</a>」<br>YouTube「<a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">ゆっくりプレミアリーグ</a>」</p>
 </div></header>
@@ -22,13 +22,14 @@
 <main>
 <section id="next">
     <h2>日程</h2>
+    <p class="tz">時刻はすべて日本時間</p>
     <div class="mw-buttons" role="tablist" aria-label="節を選ぶ">
       <button type="button" data-mw="18">第18節</button>
-      <button type="button" data-mw="19" aria-selected="true">第19節</button>
+      <button type="button" data-mw="19">第19節</button>
       <button type="button" data-mw="20">第20節</button>
     </div>
     <div id="schedule-list"></div>
-    <p class="note">日本時間で表示。日程は変更される場合があります。数字・日程は収集ファイル値で未検証です。</p>
+    <p class="note">日程は変更される場合があります。掲載内容は未確認です。最新の情報は公式発表をご確認ください。</p>
   </section>
 </main>
 <script>
@@ -37,13 +38,16 @@ function showMw(mw){
   document.querySelectorAll('.mw-buttons button').forEach(function(b){b.setAttribute('aria-selected', b.dataset.mw===mw ? 'true':'false');});
   var html='';
   SCHEDULE[mw].forEach(function(day){
-    html+='<h3>'+day.date+'</h3>';
-    day.matches.forEach(function(m){html+='<div class="fixture"><span>'+m.label+'</span><span class="time">'+m.time+'</span></div>';});
+    html+='<h3>'+day.date.replace(' 日本時間','')+'</h3>';
+    day.matches.forEach(function(m){html+='<div class="fixture'+(m.label.indexOf('アーセナル')>=0?' pick':'')+'"><span>'+m.label+'</span><span class="time">'+m.time+'</span></div>';});
   });
   document.getElementById('schedule-list').innerHTML=html;
 }
 document.querySelectorAll('.mw-buttons button').forEach(function(b){b.addEventListener('click',function(){showMw(b.dataset.mw);});});
-showMw('19');
+var rounds=Object.keys(SCHEDULE).sort(function(a,b){return a-b;});
+var current=rounds.filter(function(mw){return SCHEDULE[mw].some(function(d){return d.matches.some(function(m){return m.time!=='終了';});});})[0];
+showMw(current||rounds[rounds.length-1]);
+fetch('data.json').then(function(r){return r.json();}).then(function(d){document.getElementById('updated-line').textContent=d.updated;}).catch(function(){});
 </script>
 <footer>
   <p>Premier League Base｜プレミアリーグの情報をあなたに<br>
@@ -84,4 +88,3 @@ showMw('19');
 </script>
 </body>
 </html>
-

@@ -26,6 +26,13 @@
     <a id="featured-link" href="https://premier-genzaichi.blogspot.com/" target="_blank" rel="noopener">読み込み中</a>
   </section>
 
+  <section class="box wide entrances">
+    <h2>ブログと動画へ</h2>
+    <p><a href="https://premier-genzaichi.blogspot.com/" target="_blank" rel="noopener">ブログ「プレミアリーグの現在地」へ</a></p>
+    <p><a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">YouTube「ゆっくりプレミアリーグ」へ</a></p>
+    <p><a href="https://www.youtube.com/watch?v=bjRX71N6yqg" target="_blank" rel="noopener">xGで勝ってたのに負けた、はどこまで言えるのか（YouTube）</a></p>
+  </section>
+
   <section class="box wide results">
     <div class="latest-head"><h2><span class="mark"></span><span id="results-title">結果</span></h2>
       <p class="scroll-btns"><button type="button" id="spoiler-toggle" style="width:auto;padding:0 12px">結果を隠す</button><button type="button" id="results-prev" aria-label="前の結果へ">←</button><button type="button" id="results-next" aria-label="次の結果へ">→</button></p>
@@ -88,8 +95,8 @@
     ["順位表","table.html","順位 勝ち点 降格圏 首位 ランキング 優勝争い 残留争い"],
     ["日程","next.html","日程 試合 時刻 フラム アーセナル キックオフ 対戦カード"],
     ["記録に近い","records.html","ブルーノ ロバートソン アシスト エジル 歴代 達成間近"],
-    ["出場停止｜第18節","suspensions.html","累積警告 欠場 停止 レッドカード"],
-    ["日本人選手｜第17節","japanese.html","鎌田大地 鈴木彩艶 田中碧 坂元達裕 前田大然 三笘薫"],
+    ["出場停止","suspensions.html","累積警告 欠場 停止 レッドカード"],
+    ["日本人選手","japanese.html","鎌田大地 鈴木彩艶 田中碧 坂元達裕 前田大然 三笘薫"],
     ["個人成績","stats.html","得点 アシスト 得点王 アシスト王 ランキング ゴール"],
     ["移籍","transfers.html","移籍 補強 新加入 退団 放出 確定 公式発表"],
     ["アーセナル","arsenal.html","首位 勝ち点 フラム"],
@@ -112,12 +119,6 @@
   input.addEventListener('input',function(){render(input.value.trim());});
 })();
 </script>
-  <section class="box wide lower entrances">
-    <h2>ブログと動画へ</h2>
-    <p><a href="https://premier-genzaichi.blogspot.com/" target="_blank" rel="noopener">ブログ「プレミアリーグの現在地」へ</a></p>
-    <p><a href="https://www.youtube.com/@yukkuri_premier" target="_blank" rel="noopener">YouTube「ゆっくりプレミアリーグ」へ</a></p>
-    <p><a href="https://www.youtube.com/watch?v=bjRX71N6yqg" target="_blank" rel="noopener">xGで勝ってたのに負けた、はどこまで言えるのか（YouTube）</a></p>
-  </section>
 </main>
 <footer>
   <p>Premier League Base｜プレミアリーグの情報をあなたに<br>
@@ -242,7 +243,7 @@
     var tableDots=dotsInto(document.getElementById('table-dots'),tablePages.length,'tdot',function(i){return (i*10+1)+'〜'+((i+1)*10)+'位';});
     carousel(tableTrack,tablePages,tableDots,document.querySelector('.table-summary'),document.getElementById('table-prev'),document.getElementById('table-next'));
     // next fixtures
-    document.getElementById('next-title').textContent=d.nextFixtures.title;
+    document.getElementById('next-title').textContent=d.nextFixtures.title.replace(/\s*›\s*$/,'');
     var fixtures=document.getElementById('fixture-days');
     d.nextFixtures.days.forEach(function(day){
       var box=el('div','fixture-day');
@@ -266,6 +267,3 @@
 </script>
 </body>
 </html>
-
-
-
